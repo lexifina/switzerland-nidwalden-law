@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nidwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 06:36 UTC, Nidwalden: systematic collection (gesetze.nw.ch): 183 addresses read; 0 added, 0 changed, 0 removed; no change; 3 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-02 06:11 UTC, Nidwalden: systematic collection (gesetze.nw.ch): 146 addresses read; 0 added, 0 changed, 0 removed; no change; 3 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Nidwalden: systematic collection (gesetze.nw.ch)](https://gesetze.nw.ch/) | `<act>/` | daily | 2026-12-01 06:36 UTC | no change | watched |
+| [Nidwalden: systematic collection (gesetze.nw.ch)](https://gesetze.nw.ch/) | `<act>/` | daily | 2026-12-02 06:11 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:09](checks/2026-12.md#ch-lexwork-nidwalden-20261202t060901z) | lexwork-nidwalden | 146 | 0 | 0 | 0 | 3 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:33](checks/2026-12.md#ch-lexwork-nidwalden-20261201t063328z) | lexwork-nidwalden | 183 | 0 | 0 | 0 | 3 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:30](checks/2026-11.md#ch-lexwork-nidwalden-20261130t063031z) | lexwork-nidwalden | 128 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
 | [2026-11-29 06:18](checks/2026-11.md#ch-lexwork-nidwalden-20261129t061845z) | lexwork-nidwalden | 154 | 0 | 0 | 0 | 5 (0) | no change `verify-differ` | — |
