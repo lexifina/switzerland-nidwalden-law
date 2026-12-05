@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:30:25Z",
+ "generated": "2026-12-05T06:23:57Z",
  "latest": {
   "lexwork-nidwalden|switzerland/nidwalden/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 71,
+    "checked": 77,
     "current": 398,
     "gone": 0,
     "held": 398,
@@ -23,26 +23,26 @@
     "repo": 398,
     "source_in_scope": 398
    },
-   "check_id": "ch-lexwork-nidwalden-20261204T060134Z",
+   "check_id": "ch-lexwork-nidwalden-20261205T055837Z",
    "commits": null,
    "corpus": "switzerland/nidwalden/acts",
    "error": null,
-   "finished": "2026-12-04T06:03:14Z",
+   "finished": "2026-12-05T06:00:23Z",
    "flags": [
     {
-     "detail": "21 of 178 texts differ from the source",
+     "detail": "21 of 172 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 3,
-   "note": "gesetze.nw.ch: index of 401 acts (401 in force); held 398; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 71 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 2,
+   "note": "gesetze.nw.ch: index of 401 acts (401 in force); held 398; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 77 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 79,
+   "requests": 85,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "401 entries, 401 in force (gesetze.nw.ch)",
    "source": "lexwork-nidwalden",
-   "started": "2026-12-04T06:01:34Z",
+   "started": "2026-12-05T05:58:37Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,22 +67,22 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "711.1 (711-1-gesundheitsgesetz-gesg): 2024-07-01",
      "511.1 (511-1-finanzhaushaltgesetz-kfhg): 2016-10-01",
      "521.1 (521-1-steuergesetz-stg): 2023-01-01, 2025-01-01",
      "521.11 (521-11-steuerverordnung-stv): 2025-01-01",
      "611.11 (611-11-planungs-und-bauverordnung-pbv): 2020-11-01",
      "611.111 (611-111): 2025-01-01",
      "621.11 (621-11-kantonale-nationalstrassenverordnung-knsv): 2021-11-01",
-     "631.11 (631-11-gewasserverordnung-gewv): 2022-07-01",
-     "312.11 (312-11-volksschulverordnung-vsv): 2025-08-01"
+     "631.11 (631-11-gewasserverordnung-gewv): 2022-07-01"
     ],
     "held": 398,
-    "method": "each act compared this check (71 of 398: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from gesetze.nw.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (77 of 398: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from gesetze.nw.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 71,
-    "versions_checked": 178,
+    "swept": 77,
+    "versions_checked": 172,
     "versions_differ": 21
    }
   }
