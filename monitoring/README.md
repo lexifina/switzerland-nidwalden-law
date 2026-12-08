@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nidwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-07 06:04 UTC, Nidwalden: Systematische Sammlung (gesetze.nw.ch): 84 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 2 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-08 06:06 UTC, Nidwalden: Systematische Sammlung (gesetze.nw.ch): 81 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 3 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Nidwalden: Systematische Sammlung (gesetze.nw.ch)](https://gesetze.nw.ch/) | `<act>/` | täglich | 2026-12-07 06:04 UTC | keine Änderung | beobachtet |
+| [Nidwalden: Systematische Sammlung (gesetze.nw.ch)](https://gesetze.nw.ch/) | `<act>/` | täglich | 2026-12-08 06:06 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 06:04](checks/2026-12.md#ch-lexwork-nidwalden-20261208t060438z) | lexwork-nidwalden | 81 | 0 | 0 | 0 | 3 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-07 06:02](checks/2026-12.md#ch-lexwork-nidwalden-20261207t060238z) | lexwork-nidwalden | 84 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-06 06:08](checks/2026-12.md#ch-lexwork-nidwalden-20261206t060827z) | lexwork-nidwalden | 84 | 0 | 0 | 0 | 5 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-05 05:58](checks/2026-12.md#ch-lexwork-nidwalden-20261205t055837z) | lexwork-nidwalden | 85 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
