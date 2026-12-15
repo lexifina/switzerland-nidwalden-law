@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nidwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 15:07 UTC, Nidwalden: systematic collection (gesetze.nw.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-15 15:06 UTC, Nidwalden: systematic collection (gesetze.nw.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-15 15:06](checks/2026-12.md#ch-lexwork-nidwalden-20261215t150645z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 14:06](checks/2026-12.md#ch-lexwork-nidwalden-20261215t140650z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 13:06](checks/2026-12.md#ch-lexwork-nidwalden-20261215t130648z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 12:06](checks/2026-12.md#ch-lexwork-nidwalden-20261215t120650z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 11:06](checks/2026-12.md#ch-lexwork-nidwalden-20261215t110644z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 10:31](checks/2026-12.md#ch-lexwork-nidwalden-20261215t103128z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 09:06](checks/2026-12.md#ch-lexwork-nidwalden-20261215t090642z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 05:30](checks/2026-12.md#ch-lexwork-nidwalden-20261215t053044z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 15:07](checks/2026-12.md#ch-lexwork-nidwalden-20261214t150703z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 14:06](checks/2026-12.md#ch-lexwork-nidwalden-20261214t140657z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 13:06](checks/2026-12.md#ch-lexwork-nidwalden-20261214t130651z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
