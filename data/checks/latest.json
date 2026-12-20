@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:10:32Z",
+ "generated": "2026-12-20T16:53:43Z",
  "latest": {
   "lexwork-nidwalden|switzerland/nidwalden/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-nidwalden-20261219T150658Z",
+   "check_id": "ch-lexwork-nidwalden-20261220T165059Z",
    "commits": null,
    "corpus": "switzerland/nidwalden/acts",
    "error": "RuntimeError: switzerland-nidwalden-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:07:00Z",
+   "finished": "2026-12-20T16:51:01Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-nidwalden",
-   "started": "2026-12-19T15:06:58Z",
+   "started": "2026-12-20T16:50:59Z",
    "unexplained": 0,
    "verify": null
   }
