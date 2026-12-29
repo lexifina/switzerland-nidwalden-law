@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "111",
-   "path": "111",
+   "path": "1/111",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Nidwalden",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "121-1-kantonales-burgerrechtsgesetz-kbug",
-   "path": "121-1-kantonales-burgerrechtsgesetz-kbug",
+   "path": "1/121-1-kantonales-burgerrechtsgesetz-kbug",
    "id": "CNG A 2017, 1159, 1612",
    "eli": null,
    "title": "Gesetz über das Kantons- und das Gemeindebürgerrecht",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "122-1-nag",
-   "path": "122-1-nag",
+   "path": "1/122-1-nag",
    "id": null,
    "eli": null,
    "title": "Gesetz über Niederlassung und Aufenthalt",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "122-2-eg-zum-auslanderrecht",
-   "path": "122-2-eg-zum-auslanderrecht",
+   "path": "1/122-2-eg-zum-auslanderrecht",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Ausländer- und Integrationsgesetz und zum Asylgesetz",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "131-1-eg-bpr",
-   "path": "131-1-eg-bpr",
+   "path": "1/131-1-eg-bpr",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die politischen Rechte",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "132-1-proporzgesetz-propg",
-   "path": "132-1-proporzgesetz-propg",
+   "path": "1/132-1-proporzgesetz-propg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verhältniswahl des Landrates",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "132-2-wahl-und-abstimmungsgesetz-wag",
-   "path": "132-2-wahl-und-abstimmungsgesetz-wag",
+   "path": "1/132-2-wahl-und-abstimmungsgesetz-wag",
    "id": null,
    "eli": null,
    "title": "Gesetz über die politischen Rechte im Kanton",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "141-1-publikationsgesetz-pug",
-   "path": "141-1-publikationsgesetz-pug",
+   "path": "1/141-1-publikationsgesetz-pug",
    "id": "CNG A 2000, 681, 1250",
    "eli": null,
    "title": "Gesetz über die amtlichen Veröffentlichungen",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "151-1-landratsgesetz-lrg",
-   "path": "151-1-landratsgesetz-lrg",
+   "path": "1/151-1-landratsgesetz-lrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation und die Geschäftsführung des Landrates",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "152-1-regierungsratsgesetz",
-   "path": "152-1-regierungsratsgesetz",
+   "path": "1/152-1-regierungsratsgesetz",
    "id": "CNG A 1998, 221, 699",
    "eli": null,
    "title": "Gesetz über die Organisation des Regierungsrates und der Verwaltung",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "152-5-notstandsgesetz",
-   "path": "152-5-notstandsgesetz",
+   "path": "1/152-5-notstandsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "161-1-behordengesetz-behg",
-   "path": "161-1-behordengesetz-behg",
+   "path": "1/161-1-behordengesetz-behg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die kantonalen und kommunalen Behörden",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "161-2-haftungsgesetz",
-   "path": "161-2-haftungsgesetz",
+   "path": "1/161-2-haftungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "161-3-entschadigungsgesetz-entschg",
-   "path": "161-3-entschadigungsgesetz-entschg",
+   "path": "1/161-3-entschadigungsgesetz-entschg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Entschädigung der Behörden",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "165-1-personalgesetz-persg",
-   "path": "165-1-personalgesetz-persg",
+   "path": "1/165-1-personalgesetz-persg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "165-2-pensionskassengesetz-pkg",
-   "path": "165-2-pensionskassengesetz-pkg",
+   "path": "1/165-2-pensionskassengesetz-pkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die kantonale Pensionskasse",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "171-1-gemeindegesetz-gemg",
-   "path": "171-1-gemeindegesetz-gemg",
+   "path": "1/171-1-gemeindegesetz-gemg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Organisation und Verwaltung der Gemeinden",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "171-2-gemeindefinanzhaushaltgesetz-gemfhg",
-   "path": "171-2-gemeindefinanzhaushaltgesetz-gemfhg",
+   "path": "1/171-2-gemeindefinanzhaushaltgesetz-gemfhg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanzhaushalt der Gemeinden",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "181-1-korporationsgesetz",
-   "path": "181-1-korporationsgesetz",
+   "path": "1/181-1-korporationsgesetz",
    "id": "CNG A 1992, 709",
    "eli": null,
    "title": "Gesetz über das Korporationsbürgerrecht, die Organisation und Verwaltung der Korporationen sowie die Nutzung des Korporationsvermögens",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "191-12",
-   "path": "191-12",
+   "path": "1/191-12",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Besoldung der kantonalen Behörden, Beamten und Angestellten (Bestimmungen über den Beitrag an das Kapuzinerkloster und die Landeswallfahrten)",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "211-1-einfuhrungsgesetz-zum-zivilgesetzbuch-eg-zgb",
-   "path": "211-1-einfuhrungsgesetz-zum-zivilgesetzbuch-eg-zgb",
+   "path": "2/211-1-einfuhrungsgesetz-zum-zivilgesetzbuch-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "211-2-personlichkeitsschutzgesetz-pschg",
-   "path": "211-2-personlichkeitsschutzgesetz-pschg",
+   "path": "2/211-2-personlichkeitsschutzgesetz-pschg",
    "id": null,
    "eli": null,
    "title": "Gesetz zum Schutz der Persönlichkeit",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "211-3-grundstuckerwerbsgesetz",
-   "path": "211-3-grundstuckerwerbsgesetz",
+   "path": "2/211-3-grundstuckerwerbsgesetz",
    "id": "CNG A 1999, 933, 1282",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "211-4-flurgenossenschaftsgesetz-flurg",
-   "path": "211-4-flurgenossenschaftsgesetz-flurg",
+   "path": "2/211-4-flurgenossenschaftsgesetz-flurg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Flurgenossenschaften",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "214-1-grundbuchgesetz-gbg",
-   "path": "214-1-grundbuchgesetz-gbg",
+   "path": "2/214-1-grundbuchgesetz-gbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Grundbuch",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "214-2-kantonales-geoinformationsgesetz-kgeoig",
-   "path": "214-2-kantonales-geoinformationsgesetz-kgeoig",
+   "path": "2/214-2-kantonales-geoinformationsgesetz-kgeoig",
    "id": null,
    "eli": null,
    "title": "Gesetz über Geoinformation",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "214-3",
-   "path": "214-3",
+   "path": "2/214-3",
    "id": null,
    "eli": null,
    "title": "Hypothekar-Gesetz",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "221-1-einfuhrungsgesetz-zum-obligationenrecht-eg-or",
-   "path": "221-1-einfuhrungsgesetz-zum-obligationenrecht-eg-or",
+   "path": "2/221-1-einfuhrungsgesetz-zum-obligationenrecht-eg-or",
    "id": "CNG A 2018, 418, 981",
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Obligationenrecht",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "232-1-kantonales-datenschutzgesetz-kdsg",
-   "path": "232-1-kantonales-datenschutzgesetz-kdsg",
+   "path": "2/232-1-kantonales-datenschutzgesetz-kdsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Datenschutz",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "232-2-kantonales-registerharmonisierungsgesetz-krhg",
-   "path": "232-2-kantonales-registerharmonisierungsgesetz-krhg",
+   "path": "2/232-2-kantonales-registerharmonisierungsgesetz-krhg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Harmonisierung amtlicher Register",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "232-3-kantonales-offentlichkeitsgesetz-kog",
-   "path": "232-3-kantonales-offentlichkeitsgesetz-kog",
+   "path": "2/232-3-kantonales-offentlichkeitsgesetz-kog",
    "id": "CNG 2026-026",
    "eli": null,
    "title": "Gesetz über das Öffentlichkeitsprinzip",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "251-1-kantonales-strafgesetz-kstg",
-   "path": "251-1-kantonales-strafgesetz-kstg",
+   "path": "2/251-1-kantonales-strafgesetz-kstg",
    "id": "CNG A 2016, 1193, 1604",
    "eli": null,
    "title": "Gesetz über das kantonale Strafrecht",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "261-1-gerichtsgesetz-gerg",
-   "path": "261-1-gerichtsgesetz-gerg",
+   "path": "2/261-1-gerichtsgesetz-gerg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gerichte und die Justizbehörden",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "261-2-prozesskostengesetz-pkog",
-   "path": "261-2-prozesskostengesetz-pkog",
+   "path": "2/261-2-prozesskostengesetz-pkog",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Kosten im Verfahren vor den Gerichten und den Justizbehörden",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "261-3-kantonales-ordnungsbussengesetz-kobg",
-   "path": "261-3-kantonales-ordnungsbussengesetz-kobg",
+   "path": "2/261-3-kantonales-ordnungsbussengesetz-kobg",
    "id": "CNG 2025-026",
    "eli": null,
    "title": "Gesetz über das kantonale Ordnungsbussenverfahren",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "263-4-kantonales-opferhilfegesetz-kohg",
-   "path": "263-4-kantonales-opferhilfegesetz-kohg",
+   "path": "2/263-4-kantonales-opferhilfegesetz-kohg",
    "id": "CNG A 2018, 1131, 2182",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "264-1-sozialversicherungsrechtspflegegesetz-srg",
-   "path": "264-1-sozialversicherungsrechtspflegegesetz-srg",
+   "path": "2/264-1-sozialversicherungsrechtspflegegesetz-srg",
    "id": "CNG A 2016, 1169, 1604",
    "eli": null,
    "title": "Gesetz über die Sozialversicherungsrechtspflege",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "265-1-verwaltungsrechtspflegegesetz-vrg",
-   "path": "265-1-verwaltungsrechtspflegegesetz-vrg",
+   "path": "2/265-1-verwaltungsrechtspflegegesetz-vrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "265-5-gebuhrengesetz-gebg",
-   "path": "265-5-gebuhrengesetz-gebg",
+   "path": "2/265-5-gebuhrengesetz-gebg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die amtlichen Kosten",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "266-1-kantonales-enteignungsgesetz-kentg",
-   "path": "266-1-kantonales-enteignungsgesetz-kentg",
+   "path": "2/266-1-kantonales-enteignungsgesetz-kentg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Enteignung",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "267-1-kantonales-anwaltsgesetz-anwg",
-   "path": "267-1-kantonales-anwaltsgesetz-anwg",
+   "path": "2/267-1-kantonales-anwaltsgesetz-anwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Ausübung des Anwaltsberufes",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "268-1-beurkundungsgesetz-beurkg",
-   "path": "268-1-beurkundungsgesetz-beurkg",
+   "path": "2/268-1-beurkundungsgesetz-beurkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlichen Beurkundungen",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "271-1-eg-schkg",
-   "path": "271-1-eg-schkg",
+   "path": "2/271-1-eg-schkg",
    "id": "CNG A 2012, 1460, 1915",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "271-5-eg-lugano-ubereinkommen-eg-lugu",
-   "path": "271-5-eg-lugano-ubereinkommen-eg-lugu",
+   "path": "2/271-5-eg-lugano-ubereinkommen-eg-lugu",
    "id": "CNG A 2012, 1464, 1915",
    "eli": null,
    "title": "Einführungsgesetz zum Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "273-3-strafvollzugsgesetz-stvg",
-   "path": "273-3-strafvollzugsgesetz-stvg",
+   "path": "2/273-3-strafvollzugsgesetz-stvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Straf- und Massnahmenvollzug",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "273-4-gefangnisgesetz-gefg",
-   "path": "273-4-gefangnisgesetz-gefg",
+   "path": "2/273-4-gefangnisgesetz-gefg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das kantonale Gefängnis",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "311-1-bildungsgesetz-big",
-   "path": "311-1-bildungsgesetz-big",
+   "path": "3/311-1-bildungsgesetz-big",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Bildungswesen",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "311-4-stipendiengesetz-stipg",
-   "path": "311-4-stipendiengesetz-stipg",
+   "path": "3/311-4-stipendiengesetz-stipg",
    "id": "CNG A 2019, 1632, 2215",
    "eli": null,
    "title": "Gesetz über die Ausbildungsbeiträge",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "312-1-volksschulgesetz-vsg",
-   "path": "312-1-volksschulgesetz-vsg",
+   "path": "3/312-1-volksschulgesetz-vsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Volksschule",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "313-1-kantonales-berufsbildungsgesetz-kbbg",
-   "path": "313-1-kantonales-berufsbildungsgesetz-kbbg",
+   "path": "3/313-1-kantonales-berufsbildungsgesetz-kbbg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "314-1-mittelschulgesetz",
-   "path": "314-1-mittelschulgesetz",
+   "path": "3/314-1-mittelschulgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die kantonale Mittelschule",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "319-1-sportgesetz-sportg",
-   "path": "319-1-sportgesetz-sportg",
+   "path": "3/319-1-sportgesetz-sportg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung von Turnen und Sport",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "321-1-kulturforderungsgesetz-kfg",
-   "path": "321-1-kulturforderungsgesetz-kfg",
+   "path": "3/321-1-kulturforderungsgesetz-kfg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des kulturellen Lebens",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "322-1-kantonales-kulturguterschutzgesetz-kkgsg",
-   "path": "322-1-kantonales-kulturguterschutzgesetz-kkgsg",
+   "path": "3/322-1-kantonales-kulturguterschutzgesetz-kkgsg",
    "id": "CNG A 2020, 1384",
    "eli": null,
    "title": "Gesetz über den Schutz der Kulturgüter",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "322-2-denkmalschutzgesetz-dschg",
-   "path": "322-2-denkmalschutzgesetz-dschg",
+   "path": "3/322-2-denkmalschutzgesetz-dschg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Schutz der Kulturdenkmäler",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "323-1-archivierungsgesetz-archg",
-   "path": "323-1-archivierungsgesetz-archg",
+   "path": "3/323-1-archivierungsgesetz-archg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aktenführung und die Archivierung",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "331-1-naturschutzgesetz-nschg",
-   "path": "331-1-naturschutzgesetz-nschg",
+   "path": "3/331-1-naturschutzgesetz-nschg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Natur- und Landschaftsschutz",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "421-1-kantonales-zivilschutzgesetz-kzsg",
-   "path": "421-1-kantonales-zivilschutzgesetz-kzsg",
+   "path": "4/421-1-kantonales-zivilschutzgesetz-kzsg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "431-1-kantonales-landesversorgungsgesetz-klvg",
-   "path": "431-1-kantonales-landesversorgungsgesetz-klvg",
+   "path": "4/431-1-kantonales-landesversorgungsgesetz-klvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "511-1-finanzhaushaltgesetz-kfhg",
-   "path": "511-1-finanzhaushaltgesetz-kfhg",
+   "path": "5/511-1-finanzhaushaltgesetz-kfhg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanzhaushalt des Kantons",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "512-1-finanzausgleichsgesetz-fag",
-   "path": "512-1-finanzausgleichsgesetz-fag",
+   "path": "5/512-1-finanzausgleichsgesetz-fag",
    "id": "CNG A 2019, 916, 1395",
    "eli": null,
    "title": "Gesetz über den direkten Finanzausgleich",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "513-1-kantonales-finanzkontrollgesetz-kfkg",
-   "path": "513-1-kantonales-finanzkontrollgesetz-kfkg",
+   "path": "5/513-1-kantonales-finanzkontrollgesetz-kfkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Finanzkontrolle",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "521-1-steuergesetz-stg",
-   "path": "521-1-steuergesetz-stg",
+   "path": "5/521-1-steuergesetz-stg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Steuern des Kantons und der Gemeinden",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "531-1-einfuhrungsgesetz-zur-direkten-bundessteuer",
-   "path": "531-1-einfuhrungsgesetz-zur-direkten-bundessteuer",
+   "path": "5/531-1-einfuhrungsgesetz-zur-direkten-bundessteuer",
    "id": "CNG A 2000, 525, 1250",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die direkte Bundessteuer",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "533-1",
-   "path": "533-1",
+   "path": "5/533-1",
    "id": "CNG A 2002, 976, 1311",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Vermeidung der internationalen Doppelbesteuerung",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "611-01-baugesetz-baug",
-   "path": "611-01-baugesetz-baug",
+   "path": "6/611-01-baugesetz-baug",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Raumplanung und das öffentliche Baurecht",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "611-1-planungs-und-baugesetz-pbg",
-   "path": "611-1-planungs-und-baugesetz-pbg",
+   "path": "6/611-1-planungs-und-baugesetz-pbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Raumplanung und das öffentliche Baurecht",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "611-3-mehrwertabgabegesetz-mwag",
-   "path": "611-3-mehrwertabgabegesetz-mwag",
+   "path": "6/611-3-mehrwertabgabegesetz-mwag",
    "id": "CNG A 2017, 588, 1263",
    "eli": null,
    "title": "Einführungsgesetz zum Raumplanungsgesetz betreffend Mehrwertabgabe",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "613-1-brandschutz-und-feuerwehrgesetz-bfg",
-   "path": "613-1-brandschutz-und-feuerwehrgesetz-bfg",
+   "path": "6/613-1-brandschutz-und-feuerwehrgesetz-bfg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Brandschutz und die Feuerwehr",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "614-1-fuss-wander-und-mountainbikeweggesetz-fwmg",
-   "path": "614-1-fuss-wander-und-mountainbikeweggesetz-fwmg",
+   "path": "6/614-1-fuss-wander-und-mountainbikeweggesetz-fwmg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Fuss-, Wander-, und Mountainbikewege",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "622-1-strassengesetz-strg",
-   "path": "622-1-strassengesetz-strg",
+   "path": "6/622-1-strassengesetz-strg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Bau und Unterhalt von Strassen und Velowegen",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "631-1-gewassergesetz-gewg",
-   "path": "631-1-gewassergesetz-gewg",
+   "path": "6/631-1-gewassergesetz-gewg",
    "id": "CNG A 2020, 327, 2029",
    "eli": null,
    "title": "Gesetz über die Gewässer",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "641-1-kantonales-energiegesetz-keng",
-   "path": "641-1-kantonales-energiegesetz-keng",
+   "path": "6/641-1-kantonales-energiegesetz-keng",
    "id": null,
    "eli": null,
    "title": "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "641-2-kantonales-stromversorgungsgesetz-kstromvg",
-   "path": "641-2-kantonales-stromversorgungsgesetz-kstromvg",
+   "path": "6/641-2-kantonales-stromversorgungsgesetz-kstromvg",
    "id": "CNG A 2013, 511, 1060",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Stromversorgung",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "642-1-elektrizitatswerkgesetz-ewng",
-   "path": "642-1-elektrizitatswerkgesetz-ewng",
+   "path": "6/642-1-elektrizitatswerkgesetz-ewng",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Kantonale Elektrizitätswerk Nidwalden",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "642-31",
-   "path": "642-31",
+   "path": "6/642-31",
    "id": "CNG A 1956, 635",
    "eli": null,
    "title": "Gesetz betreffend die Erstellung von neuen Kraftwerkanlagen des Kantonalen Elektrizitätswerkes Nidwalden",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "651-1-kantonales-strassenverkehrsgesetz-ksvg",
-   "path": "651-1-kantonales-strassenverkehrsgesetz-ksvg",
+   "path": "6/651-1-kantonales-strassenverkehrsgesetz-ksvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "651-3",
-   "path": "651-3",
+   "path": "6/651-3",
    "id": "CNG A 2008, 2105, A 2009, 2",
    "eli": null,
    "title": "Gesetz über die Strassenverkehrssteuern",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "652-1-verkehrsgesetz-ovg",
-   "path": "652-1-verkehrsgesetz-ovg",
+   "path": "6/652-1-verkehrsgesetz-ovg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des öffentlichen Verkehrs",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "654-1-schifffahrtsgesetz-kbsg",
-   "path": "654-1-schifffahrtsgesetz-kbsg",
+   "path": "6/654-1-schifffahrtsgesetz-kbsg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "711-1-gesundheitsgesetz-gesg",
-   "path": "711-1-gesundheitsgesetz-gesg",
+   "path": "7/711-1-gesundheitsgesetz-gesg",
    "id": null,
    "eli": null,
    "title": "Gesetz zur Erhaltung und Förderung der Gesundheit",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "712-1-pflegeausbildungsforderungsgesetz-pafg",
-   "path": "712-1-pflegeausbildungsforderungsgesetz-pafg",
+   "path": "7/712-1-pflegeausbildungsforderungsgesetz-pafg",
    "id": "CNG 2024-018",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "714-1-spitalgesetz-spitg",
-   "path": "714-1-spitalgesetz-spitg",
+   "path": "7/714-1-spitalgesetz-spitg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Kantonsspital",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "717-1-lebensmittel-und-veterinargesetz-lvg",
-   "path": "717-1-lebensmittel-und-veterinargesetz-lvg",
+   "path": "7/717-1-lebensmittel-und-veterinargesetz-lvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Lebensmittel und das Veterinärwesen",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "721-1-kantonales-umweltschutzgesetz-kusg",
-   "path": "721-1-kantonales-umweltschutzgesetz-kusg",
+   "path": "7/721-1-kantonales-umweltschutzgesetz-kusg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "732-4",
-   "path": "732-4",
+   "path": "7/732-4",
    "id": "CNG A 2000, 527, 1250",
    "eli": null,
    "title": "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "741-1",
-   "path": "741-1",
+   "path": "7/741-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "741-3-erganzungsleistungsgesetz-kelg",
-   "path": "741-3-erganzungsleistungsgesetz-kelg",
+   "path": "7/741-3-erganzungsleistungsgesetz-kelg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "742-1-krankenversicherungsgesetz-kkvg",
-   "path": "742-1-krankenversicherungsgesetz-kkvg",
+   "path": "7/742-1-krankenversicherungsgesetz-kkvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "745-1-kantonales-arbeitsvermittlungsgesetz-kavg",
-   "path": "745-1-kantonales-arbeitsvermittlungsgesetz-kavg",
+   "path": "7/745-1-kantonales-arbeitsvermittlungsgesetz-kavg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "751-2",
-   "path": "751-2",
+   "path": "7/751-2",
    "id": "CNG A 1994, 1755",
    "eli": null,
    "title": "Gesetz über die Wohnbau- und Eigentumsförderung",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "751-3-wohnraumforderungsgesetz-wrfg",
-   "path": "751-3-wohnraumforderungsgesetz-wrfg",
+   "path": "7/751-3-wohnraumforderungsgesetz-wrfg",
    "id": "CNG A 2017, 580, 1263",
    "eli": null,
    "title": "Gesetz über die Förderung des preisgünstigen Wohnraumes",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "761-1-sozialhilfegesetz-shg",
-   "path": "761-1-sozialhilfegesetz-shg",
+   "path": "7/761-1-sozialhilfegesetz-shg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Sozialhilfe",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "761-2-betreuungsgesetz-betrg",
-   "path": "761-2-betreuungsgesetz-betrg",
+   "path": "7/761-2-betreuungsgesetz-betrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "762-1-kantonales-familienzulagengesetz-kfamzg",
-   "path": "762-1-kantonales-familienzulagengesetz-kfamzg",
+   "path": "7/762-1-kantonales-familienzulagengesetz-kfamzg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Gesetz über die Familienzulagen",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "764-1-kinderbetreuungsgesetz-kibg",
-   "path": "764-1-kinderbetreuungsgesetz-kibg",
+   "path": "7/764-1-kinderbetreuungsgesetz-kibg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die familienergänzende Kinderbetreuung",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "811-1-wirtschaftsforderungsgesetz-wfg",
-   "path": "811-1-wirtschaftsforderungsgesetz-wfg",
+   "path": "8/811-1-wirtschaftsforderungsgesetz-wfg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung der Wirtschaft",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "821-1-kantonales-landwirtschaftsgesetz-klwg",
-   "path": "821-1-kantonales-landwirtschaftsgesetz-klwg",
+   "path": "8/821-1-kantonales-landwirtschaftsgesetz-klwg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "825-1-bauerliches-grundbesitzgesetz-bgbg",
-   "path": "825-1-bauerliches-grundbesitzgesetz-bgbg",
+   "path": "8/825-1-bauerliches-grundbesitzgesetz-bgbg",
    "id": "CNG A 2017, 1816; 2018, 134",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über den bäuerlichen Grundbesitz",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "826-2-viehversicherungsgesetz-viehvg",
-   "path": "826-2-viehversicherungsgesetz-viehvg",
+   "path": "8/826-2-viehversicherungsgesetz-viehvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Viehversicherung",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "826-3-hundegesetz-hug",
-   "path": "826-3-hundegesetz-hug",
+   "path": "8/826-3-hundegesetz-hug",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Halten von Hunden",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "831-1-kantonales-waldgesetz-kwag",
-   "path": "831-1-kantonales-waldgesetz-kwag",
+   "path": "8/831-1-kantonales-waldgesetz-kwag",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Wald",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "841-1-kantonales-jagdgesetz-kjsg",
-   "path": "841-1-kantonales-jagdgesetz-kjsg",
+   "path": "8/841-1-kantonales-jagdgesetz-kjsg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "842-1-fischereigesetz-kfg",
-   "path": "842-1-fischereigesetz-kfg",
+   "path": "8/842-1-fischereigesetz-kfg",
    "id": "CNG A 1968, 547",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Fischerei",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "852-1-bergregalgesetz-brg",
-   "path": "852-1-bergregalgesetz-brg",
+   "path": "8/852-1-bergregalgesetz-brg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gewinnung mineralischer Rohstoffe",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "853-1",
-   "path": "853-1",
+   "path": "8/853-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einfuhr und den Verkauf von Salz",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "854-1-gastgewerbegesetz-ggg",
-   "path": "854-1-gastgewerbegesetz-ggg",
+   "path": "8/854-1-gastgewerbegesetz-ggg",
    "id": "CNG A 2018, 2015; A 2019, 2215",
    "eli": null,
    "title": "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "863-1-markt-und-reisendengesetz-mrg",
-   "path": "863-1-markt-und-reisendengesetz-mrg",
+   "path": "8/863-1-markt-und-reisendengesetz-mrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Märkte und das Reisendengewerbe",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "865-1-tourismusforderungsgesetz-tfg",
-   "path": "865-1-tourismusforderungsgesetz-tfg",
+   "path": "8/865-1-tourismusforderungsgesetz-tfg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des Tourismus",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "866-1-kantonalbankgesetz-nkbg",
-   "path": "866-1-kantonalbankgesetz-nkbg",
+   "path": "8/866-1-kantonalbankgesetz-nkbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Nidwaldner Kantonalbank",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "867-1-sachversicherungsgesetz-nsvg",
-   "path": "867-1-sachversicherungsgesetz-nsvg",
+   "path": "8/867-1-sachversicherungsgesetz-nsvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Nidwaldner Sachversicherung",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "867-3-hilfsfondsgesetz-hifg",
-   "path": "867-3-hilfsfondsgesetz-hifg",
+   "path": "8/867-3-hilfsfondsgesetz-hifg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Vergütung nicht versicherbarer Elementarschäden",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "911-0-katastropheneinsatzgesetz-kateg",
-   "path": "911-0-katastropheneinsatzgesetz-kateg",
+   "path": "9/911-0-katastropheneinsatzgesetz-kateg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Katastropheneinsatz",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "911-1-polizeigesetz-polg",
-   "path": "911-1-polizeigesetz-polg",
+   "path": "9/911-1-polizeigesetz-polg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Polizeiwesen",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "921-1-ruhetagsgesetz-rtg",
-   "path": "921-1-ruhetagsgesetz-rtg",
+   "path": "9/921-1-ruhetagsgesetz-rtg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlichen Ruhetage",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "932-1-kantonales-geldspielgesetz-kgspg",
-   "path": "932-1-kantonales-geldspielgesetz-kgspg",
+   "path": "9/932-1-kantonales-geldspielgesetz-kgspg",
    "id": "CNG A 2020, 1119, 1846",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Geldspiele",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "121-11-kantonale-burgerrechtsverordnung-kbuv",
-   "path": "121-11-kantonale-burgerrechtsverordnung-kbuv",
+   "path": "1/121-11-kantonale-burgerrechtsverordnung-kbuv",
    "id": "CNG A 2017, 1613",
    "eli": null,
    "title": "Verordnung zum kantonalen Bürgerrechtsgesetz",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "122-11-nav",
-   "path": "122-11-nav",
+   "path": "1/122-11-nav",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über Niederlassung und Aufenthalt",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "122-21-auslanderverordnung-ausv",
-   "path": "122-21-auslanderverordnung-ausv",
+   "path": "1/122-21-auslanderverordnung-ausv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Ausländerrecht",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "132-11-proporzverordnung-propv",
-   "path": "132-11-proporzverordnung-propv",
+   "path": "1/132-11-proporzverordnung-propv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "133-12-urnenabstimmungsverordnung-uav",
-   "path": "133-12-urnenabstimmungsverordnung-uav",
+   "path": "1/133-12-urnenabstimmungsverordnung-uav",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung über Urnenabstimmungen in kommunalen Angelegenheiten",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "141-11-publikationsverordnung-puv",
-   "path": "141-11-publikationsverordnung-puv",
+   "path": "1/141-11-publikationsverordnung-puv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Publikationsgesetz",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "151-11-landratsreglement-lrr",
-   "path": "151-11-landratsreglement-lrr",
+   "path": "1/151-11-landratsreglement-lrr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Geschäftsordnung des Landrates",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "152-11-regierungsratsverordnung-rrv",
-   "path": "152-11-regierungsratsverordnung-rrv",
+   "path": "1/152-11-regierungsratsverordnung-rrv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "152-12-informationsreglement-infor",
-   "path": "152-12-informationsreglement-infor",
+   "path": "1/152-12-informationsreglement-infor",
    "id": null,
    "eli": null,
    "title": "Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die Verwaltung",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "152-51-notstandsverordnung",
-   "path": "152-51-notstandsverordnung",
+   "path": "1/152-51-notstandsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "152-511-notorganisationsreglement",
-   "path": "152-511-notorganisationsreglement",
+   "path": "1/152-511-notorganisationsreglement",
    "id": "CNG A 2004, 445, 550",
    "eli": null,
    "title": "Reglement über die Notorganisation des Kantons Nidwalden",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "152-512-care-reglement",
-   "path": "152-512-care-reglement",
+   "path": "1/152-512-care-reglement",
    "id": "CNG A 2007, 1435",
    "eli": null,
    "title": "Reglement über die Organisation CARE Nidwalden",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "165-111-personalverordnung-persv",
-   "path": "165-111-personalverordnung-persv",
+   "path": "1/165-111-personalverordnung-persv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Personalgesetz",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "165-115-parkplatzbenutzungsverordnung-parkbv",
-   "path": "165-115-parkplatzbenutzungsverordnung-parkbv",
+   "path": "1/165-115-parkplatzbenutzungsverordnung-parkbv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "165-116-verordnung-uber-das-vorschlagswesen",
-   "path": "165-116-verordnung-uber-das-vorschlagswesen",
+   "path": "1/165-116-verordnung-uber-das-vorschlagswesen",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "165-117-lehrpersonalverordnung-lpv",
-   "path": "165-117-lehrpersonalverordnung-lpv",
+   "path": "1/165-117-lehrpersonalverordnung-lpv",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Lehrpersonen",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "171-21-gemeindefinanzhaushaltverordnung-gemfhv",
-   "path": "171-21-gemeindefinanzhaushaltverordnung-gemfhv",
+   "path": "1/171-21-gemeindefinanzhaushaltverordnung-gemfhv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Gemeinden",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "191-11",
-   "path": "191-11",
+   "path": "1/191-11",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Verwaltung des Diözesanfonds",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "211-12-beistandsentschadigungsverordnung-bev",
-   "path": "211-12-beistandsentschadigungsverordnung-bev",
+   "path": "2/211-12-beistandsentschadigungsverordnung-bev",
    "id": "CNG A 2012, 1855",
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zum Zivilgesetzbuch über die Entschädigung für Beiständinnen und Beistände",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "211-15-vollziehungsverordnung-2-zum-eg-zgb",
-   "path": "211-15-vollziehungsverordnung-2-zum-eg-zgb",
+   "path": "2/211-15-vollziehungsverordnung-2-zum-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "211-31-grundstuckerwerbsverordnung",
-   "path": "211-31-grundstuckerwerbsverordnung",
+   "path": "2/211-31-grundstuckerwerbsverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Grundstückerwerbsgesetz",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "211-41-flurgenossenschaftsverordnung-flurv",
-   "path": "211-41-flurgenossenschaftsverordnung-flurv",
+   "path": "2/211-41-flurgenossenschaftsverordnung-flurv",
    "id": "CNG A 2013, 1720",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Flurgenossenschaften",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "214-11-kantonale-grundbuchverordnung-kgbv",
-   "path": "214-11-kantonale-grundbuchverordnung-kgbv",
+   "path": "2/214-11-kantonale-grundbuchverordnung-kgbv",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über das Grundbuch",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "214-21-kantonale-geoinformationsverordnung-kgeoiv",
-   "path": "214-21-kantonale-geoinformationsverordnung-kgeoiv",
+   "path": "2/214-21-kantonale-geoinformationsverordnung-kgeoiv",
    "id": "CNG A 2012, 1861",
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Geoinformationsgesetz",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "214-222",
-   "path": "214-222",
+   "path": "2/214-222",
    "id": null,
    "eli": null,
    "title": "Reglement über das Meldewesen der amtlichen Vermessung",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "232-21-kantonale-registerharmonisierungsverordnung-krhv",
-   "path": "232-21-kantonale-registerharmonisierungsverordnung-krhv",
+   "path": "2/232-21-kantonale-registerharmonisierungsverordnung-krhv",
    "id": "CNG A 2012, 1858",
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Registerharmonisierungsgesetz",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "261-31-kantonale-ordnungsbussenverordnung-kobv",
-   "path": "261-31-kantonale-ordnungsbussenverordnung-kobv",
+   "path": "2/261-31-kantonale-ordnungsbussenverordnung-kobv",
    "id": "CNG 2025-027",
    "eli": null,
    "title": "Verordnung zum Kantonalen Ordnungsbussengesetz",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "263-11-kantonale-strafregisterverordnung-kstrv",
-   "path": "263-11-kantonale-strafregisterverordnung-kstrv",
+   "path": "2/263-11-kantonale-strafregisterverordnung-kstrv",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über das Strafregister",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "263-13-kantonale-dna-profil-verordnung-kdnapv",
-   "path": "263-13-kantonale-dna-profil-verordnung-kdnapv",
+   "path": "2/263-13-kantonale-dna-profil-verordnung-kdnapv",
    "id": "CNG A 2015, 1008",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "263-14",
-   "path": "263-14",
+   "path": "2/263-14",
    "id": "CNG A 2015, 1010",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die Bearbeitung biometrischer erkennungsdienstlicher Daten",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "265-2-verfassungsgerichtsverordnung-vgv",
-   "path": "265-2-verfassungsgerichtsverordnung-vgv",
+   "path": "2/265-2-verfassungsgerichtsverordnung-vgv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Verfahren vor dem Verfassungsgericht",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "265-51-gebuhrenverordnung-gebv",
-   "path": "265-51-gebuhrenverordnung-gebv",
+   "path": "2/265-51-gebuhrenverordnung-gebv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die amtlichen Kosten",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "266-11-kantonale-enteignungsverordnung-kentv",
-   "path": "266-11-kantonale-enteignungsverordnung-kentv",
+   "path": "2/266-11-kantonale-enteignungsverordnung-kentv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Enteignung",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "267-11-anwaltsverordnung",
-   "path": "267-11-anwaltsverordnung",
+   "path": "2/267-11-anwaltsverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Ausübung des Anwaltsberufes",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "268-11-beurkundungsverordnung-beurkv",
-   "path": "268-11-beurkundungsverordnung-beurkv",
+   "path": "2/268-11-beurkundungsverordnung-beurkv",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "268-12-beurkundungsgebuhrenverordnung-beurkgebv",
-   "path": "268-12-beurkundungsgebuhrenverordnung-beurkgebv",
+   "path": "2/268-12-beurkundungsgebuhrenverordnung-beurkgebv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Beurkundungsgebühren",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "268-111-beurkundungsreglement-beurkr",
-   "path": "268-111-beurkundungsreglement-beurkr",
+   "path": "2/268-111-beurkundungsreglement-beurkr",
    "id": null,
    "eli": null,
    "title": "Reglement über die öffentliche Beurkundung",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "311-41-stipendienverordnung-stipv",
-   "path": "311-41-stipendienverordnung-stipv",
+   "path": "3/311-41-stipendienverordnung-stipv",
    "id": "CNG A 2019, 2224",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Ausbildungsbeiträge",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "311-52-nareg-vo",
-   "path": "311-52-nareg-vo",
+   "path": "3/311-52-nareg-vo",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Register über die Gesundheitsfachpersonen NAREG",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "311-53-maturitatsanerkennungsreglement-mar",
-   "path": "311-53-maturitatsanerkennungsreglement-mar",
+   "path": "3/311-53-maturitatsanerkennungsreglement-mar",
    "id": "CNG 2025-024",
    "eli": null,
    "title": "Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "312-11-volksschulverordnung-vsv",
-   "path": "312-11-volksschulverordnung-vsv",
+   "path": "3/312-11-volksschulverordnung-vsv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Volksschule",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "313-11-kantonale-berufsbildungsverordnung-kbbv",
-   "path": "313-11-kantonale-berufsbildungsverordnung-kbbv",
+   "path": "3/313-11-kantonale-berufsbildungsverordnung-kbbv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "313-12-bruckenangebotsverordnung-brav",
-   "path": "313-12-bruckenangebotsverordnung-brav",
+   "path": "3/313-12-bruckenangebotsverordnung-brav",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "313-13-kantonale-berufsmaturitatsverordnung-kbmv",
-   "path": "313-13-kantonale-berufsmaturitatsverordnung-kbmv",
+   "path": "3/313-13-kantonale-berufsmaturitatsverordnung-kbmv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Berufsmaturität",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "313-113-aufnahmeverordnung-sog-fms-avsog",
-   "path": "313-113-aufnahmeverordnung-sog-fms-avsog",
+   "path": "3/313-113-aufnahmeverordnung-sog-fms-avsog",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufnahme in schulisch organisierte Grundbildungen sowie in Fachmittelschulen",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "314-11-mittelschulverordnung-msv",
-   "path": "314-11-mittelschulverordnung-msv",
+   "path": "3/314-11-mittelschulverordnung-msv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "314-12-kantonale-maturitatsverordnung",
-   "path": "314-12-kantonale-maturitatsverordnung",
+   "path": "3/314-12-kantonale-maturitatsverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung betreffend die Maturitätsprüfung",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "314-111-maturitatsarbeitsreglement-mr",
-   "path": "314-111-maturitatsarbeitsreglement-mr",
+   "path": "3/314-111-maturitatsarbeitsreglement-mr",
    "id": "CNG A 2014, 1248",
    "eli": null,
    "title": "Reglement über die Maturitätsarbeit an der kantonalen Mittelschule",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "319-11-sportverordnung",
-   "path": "319-11-sportverordnung",
+   "path": "3/319-11-sportverordnung",
    "id": "CNG A 2005, 1738",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Förderung von Turnen und Sport",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "321-11-kulturforderungsverordnung",
-   "path": "321-11-kulturforderungsverordnung",
+   "path": "3/321-11-kulturforderungsverordnung",
    "id": "CNG A 2004, 1139",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Förderung des kulturellen Lebens",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "321-111-bibliotheksreglement",
-   "path": "321-111-bibliotheksreglement",
+   "path": "3/321-111-bibliotheksreglement",
    "id": "CNG A 1996, 1519",
    "eli": null,
    "title": "Reglement über die Benutzung der Kantonsbibliothek",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "322-11-kantonale-kulturguterschutzverordnung-kkgsv",
-   "path": "322-11-kantonale-kulturguterschutzverordnung-kkgsv",
+   "path": "3/322-11-kantonale-kulturguterschutzverordnung-kkgsv",
    "id": "CNG A 2020, 1837",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über den Schutz der Kulturgüter",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "322-21-denkmalschutzverordnung-dschv",
-   "path": "322-21-denkmalschutzverordnung-dschv",
+   "path": "3/322-21-denkmalschutzverordnung-dschv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über den Schutz der Kulturdenkmäler",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "323-11-archivierungsverordnung-archv",
-   "path": "323-11-archivierungsverordnung-archv",
+   "path": "3/323-11-archivierungsverordnung-archv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Archivierungsgesetz",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "331-11-naturschutzverordnung-nschv",
-   "path": "331-11-naturschutzverordnung-nschv",
+   "path": "3/331-11-naturschutzverordnung-nschv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über den Natur- und Landschaftsschutz",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "331-12-pschv",
-   "path": "331-12-pschv",
+   "path": "3/331-12-pschv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Pflegebeiträge in Schutzgebieten",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "331-13",
-   "path": "331-13",
+   "path": "3/331-13",
    "id": "CNG A 2005, 1867",
    "eli": null,
    "title": "Verordnung über den Schutz bedrohter Tiere und Pflanzen",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "332-11-biotopschutzverordnung-bschv",
-   "path": "332-11-biotopschutzverordnung-bschv",
+   "path": "3/332-11-biotopschutzverordnung-bschv",
    "id": "CNG A 2017, 680",
    "eli": null,
    "title": "Verordnung über den Schutz der Moore und Trockenstandorte",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "332-12",
-   "path": "332-12",
+   "path": "3/332-12",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Schutz des Gnappiriedes in der Gemeinde Stans",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "332-14",
-   "path": "332-14",
+   "path": "3/332-14",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Schutz des Stansstaderriedes",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "332-21-landschaftsschutzverordnung-lschv",
-   "path": "332-21-landschaftsschutzverordnung-lschv",
+   "path": "3/332-21-landschaftsschutzverordnung-lschv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Landschaftsschutzzonen",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "411-1-militarverordnung",
-   "path": "411-1-militarverordnung",
+   "path": "4/411-1-militarverordnung",
    "id": "CNG A 2008, 695",
    "eli": null,
    "title": "Einführungsverordnung zum Militärgesetz und zum Militärstrafgesetz",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "413-1-wehrpflichtersatzverordnung-kwpev",
-   "path": "413-1-wehrpflichtersatzverordnung-kwpev",
+   "path": "4/413-1-wehrpflichtersatzverordnung-kwpev",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "421-11-kantonale-zivilschutzverordnung",
-   "path": "421-11-kantonale-zivilschutzverordnung",
+   "path": "4/421-11-kantonale-zivilschutzverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Zivilschutzgesetz",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "431-11-landesversorgungsverordnung-klvv",
-   "path": "431-11-landesversorgungsverordnung-klvv",
+   "path": "4/431-11-landesversorgungsverordnung-klvv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Kantonalen Landesversorgungsgesetz",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "511-11-finanzhaushaltverordnung-kfhv",
-   "path": "511-11-finanzhaushaltverordnung-kfhv",
+   "path": "5/511-11-finanzhaushaltverordnung-kfhv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über den Finanzhaushalt des Kantons",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "511-12-iks-verordnung-iksv",
-   "path": "511-12-iks-verordnung-iksv",
+   "path": "5/511-12-iks-verordnung-iksv",
    "id": "CNG A 2020, 1808",
    "eli": null,
    "title": "Verordnung über das Interne Kontrollsystem",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "521-11-steuerverordnung-stv",
-   "path": "521-11-steuerverordnung-stv",
+   "path": "5/521-11-steuerverordnung-stv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Steuern des Kantons und der Gemeinden",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "531-11",
-   "path": "531-11",
+   "path": "5/531-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zur direkten Bundessteuer",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "532-1-kantonale-verrechnungssteuerverordnung",
-   "path": "532-1-kantonale-verrechnungssteuerverordnung",
+   "path": "5/532-1-kantonale-verrechnungssteuerverordnung",
    "id": "CNG A 2001, 1159",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Verrechnungssteuer",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "611-4-kantonale-zweitwohnungsverordnung-kzwv",
-   "path": "611-4-kantonale-zweitwohnungsverordnung-kzwv",
+   "path": "6/611-4-kantonale-zweitwohnungsverordnung-kzwv",
    "id": "CNG A 2015, 2025",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "611-011-bauverordnung",
-   "path": "611-011-bauverordnung",
+   "path": "6/611-011-bauverordnung",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "611-11-planungs-und-bauverordnung-pbv",
-   "path": "611-11-planungs-und-bauverordnung-pbv",
+   "path": "6/611-11-planungs-und-bauverordnung-pbv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Planungs- und Baugesetz",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "611-12-reklamenverordnung-reklv",
-   "path": "611-12-reklamenverordnung-reklv",
+   "path": "6/611-12-reklamenverordnung-reklv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Aussen- und Strassenreklamen",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "612-11-ivobv",
-   "path": "612-11-ivobv",
+   "path": "6/612-11-ivobv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "613-11-brandschutz-und-feuerwehrverordnung-bfv",
-   "path": "613-11-brandschutz-und-feuerwehrverordnung-bfv",
+   "path": "6/613-11-brandschutz-und-feuerwehrverordnung-bfv",
    "id": "CNG A 2018, 640",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über den Brandschutz und die Feuerwehr",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "613-12-feuerwehrentschadigungsverordnung-fev",
-   "path": "613-12-feuerwehrentschadigungsverordnung-fev",
+   "path": "6/613-12-feuerwehrentschadigungsverordnung-fev",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung betreffend die Entschädigung für die Angehörigen der Feuerwehr",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "613-112-beitragsreglement-brandbekampfung",
-   "path": "613-112-beitragsreglement-brandbekampfung",
+   "path": "6/613-112-beitragsreglement-brandbekampfung",
    "id": "CNG A 2018, 2137",
    "eli": null,
    "title": "Reglement über Beitragsleistungen an die Brandbekämpfung",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "614-11-mountainbikeweg-entschadigungsverordnung-mev",
-   "path": "614-11-mountainbikeweg-entschadigungsverordnung-mev",
+   "path": "6/614-11-mountainbikeweg-entschadigungsverordnung-mev",
    "id": "CNG 2026-032",
    "eli": null,
    "title": "Verordnung zur Entschädigung bei der Ersterstellung von Mountainbikewegen",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "621-11-kantonale-nationalstrassenverordnung-knsv",
-   "path": "621-11-kantonale-nationalstrassenverordnung-knsv",
+   "path": "6/621-11-kantonale-nationalstrassenverordnung-knsv",
    "id": "CNG A 2021, 1892",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Nationalstrassen",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "622-11-strassenverordnung-strv",
-   "path": "622-11-strassenverordnung-strv",
+   "path": "6/622-11-strassenverordnung-strv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Strassengesetz",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "622-14-perimeterverordnung-periv",
-   "path": "622-14-perimeterverordnung-periv",
+   "path": "6/622-14-perimeterverordnung-periv",
    "id": "CNG A 2016, 726",
    "eli": null,
    "title": "Vollzugsverordnung über das Perimeterverfahren",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "631-11-gewasserverordnung-gewv",
-   "path": "631-11-gewasserverordnung-gewv",
+   "path": "6/631-11-gewasserverordnung-gewv",
    "id": "CNG A 2020, 2031",
    "eli": null,
    "title": "Vollzugsverordnung zum Gewässergesetz",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "641-11-kantonale-energieverordnung-kenv",
-   "path": "641-11-kantonale-energieverordnung-kenv",
+   "path": "6/641-11-kantonale-energieverordnung-kenv",
    "id": "CNG A 2021, 1240",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "642-12",
-   "path": "642-12",
+   "path": "6/642-12",
    "id": "CNG A 2014, 2320",
    "eli": null,
    "title": "Reglement über die allgemeinen Bedingungen für die Netznutzung und die Lieferung elektrischer Energie",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "642-121",
-   "path": "642-121",
+   "path": "6/642-121",
    "id": "CNG A 2014, 2334",
    "eli": null,
    "title": "Reglement für Anschlüsse an das Verteilnetz des EWN",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "651-112-parkplatzreglement",
-   "path": "651-112-parkplatzreglement",
+   "path": "6/651-112-parkplatzreglement",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "653-1",
-   "path": "653-1",
+   "path": "6/653-1",
    "id": "CNG A 1966, 57",
    "eli": null,
    "title": "Verordnung über den Beitritt des Kantons Nidwalden zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "653-111-reglement-ikss",
-   "path": "653-111-reglement-ikss",
+   "path": "6/653-111-reglement-ikss",
    "id": "CNG CNG 2022-0232",
    "eli": null,
    "title": "Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "654-11-schifffahrtsverordnung",
-   "path": "654-11-schifffahrtsverordnung",
+   "path": "6/654-11-schifffahrtsverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Schifffahrtsgesetz",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "654-12-vmrb",
-   "path": "654-12-vmrb",
+   "path": "6/654-12-vmrb",
    "id": "CNG 2024-022",
    "eli": null,
    "title": "Verordnung über die Melde-, Reinigungs- und Bewilligungspflicht für Schiffe",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "655-11-kantonale-luftfahrtsverordnung-klfv",
-   "path": "655-11-kantonale-luftfahrtsverordnung-klfv",
+   "path": "6/655-11-kantonale-luftfahrtsverordnung-klfv",
    "id": "CNG A 2019, 816",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "711-11-gesundheitsverordnung-gesv",
-   "path": "711-11-gesundheitsverordnung-gesv",
+   "path": "7/711-11-gesundheitsverordnung-gesv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesundheitsgesetz",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "711-15-kantonale-passivrauchschutzverordnung-kprsv",
-   "path": "711-15-kantonale-passivrauchschutzverordnung-kprsv",
+   "path": "7/711-15-kantonale-passivrauchschutzverordnung-kprsv",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung zum Schutz vor Passivrauchen",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "712-11-pflegeausbildungsforderungsverordnung-pafv",
-   "path": "712-11-pflegeausbildungsforderungsverordnung-pafv",
+   "path": "7/712-11-pflegeausbildungsforderungsverordnung-pafv",
    "id": "CNG 2024-019",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "714-13",
-   "path": "714-13",
+   "path": "7/714-13",
    "id": "CNG A 2010, 562",
    "eli": null,
    "title": "Verordnung über den Patientenfonds des Kantonsspitals",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "715-2-friedhofs-und-bestattungsverordnung-fbv",
-   "path": "715-2-friedhofs-und-bestattungsverordnung-fbv",
+   "path": "7/715-2-friedhofs-und-bestattungsverordnung-fbv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung über die Friedhöfe und Bestattungen",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "716-1-kantonale-betaubungsmittelverordnung-kbetmv",
-   "path": "716-1-kantonale-betaubungsmittelverordnung-kbetmv",
+   "path": "7/716-1-kantonale-betaubungsmittelverordnung-kbetmv",
    "id": "CNG A 2016, 722",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die Betäubungsmittel",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "717-11-lebensmittel-und-veterinarverordnung-lvv",
-   "path": "717-11-lebensmittel-und-veterinarverordnung-lvv",
+   "path": "7/717-11-lebensmittel-und-veterinarverordnung-lvv",
    "id": "CNG A 2011, 1783",
    "eli": null,
    "title": "Vollzugsverordnung zum Lebensmittel- und Veterinärgesetz",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "721-11-kantonale-umweltschutzverordnung-kusv",
-   "path": "721-11-kantonale-umweltschutzverordnung-kusv",
+   "path": "7/721-11-kantonale-umweltschutzverordnung-kusv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Umweltschutzgesetz",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "721-12-kantonale-chemikalienverordnung-kchemv",
-   "path": "721-12-kantonale-chemikalienverordnung-kchemv",
+   "path": "7/721-12-kantonale-chemikalienverordnung-kchemv",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor gefährlichen Stoffen und Zubereitungen",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "721-13-smog-verordnung",
-   "path": "721-13-smog-verordnung",
+   "path": "7/721-13-smog-verordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "731-1-kantonale-arbeitsverordnung-karv",
-   "path": "731-1-kantonale-arbeitsverordnung-karv",
+   "path": "7/731-1-kantonale-arbeitsverordnung-karv",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "731-2",
-   "path": "731-2",
+   "path": "7/731-2",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die Heimarbeit",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "741-2",
-   "path": "741-2",
+   "path": "7/741-2",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die Invalidenversicherung",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "741-11-ausgleichskassenverordnung-akv",
-   "path": "741-11-ausgleichskassenverordnung-akv",
+   "path": "7/741-11-ausgleichskassenverordnung-akv",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "741-31-kantonale-erganzungsleistungsverordnung-kelv",
-   "path": "741-31-kantonale-erganzungsleistungsverordnung-kelv",
+   "path": "7/741-31-kantonale-erganzungsleistungsverordnung-kelv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "741-32",
-   "path": "741-32",
+   "path": "7/741-32",
    "id": "CNG A 2020, 2402",
    "eli": null,
    "title": "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2026",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "742-2-ev-uvg",
-   "path": "742-2-ev-uvg",
+   "path": "7/742-2-ev-uvg",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Unfallversicherung",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "742-12",
-   "path": "742-12",
+   "path": "7/742-12",
    "id": "CNG A 2017, 6",
    "eli": null,
    "title": "Einführungsverordnung betreffend die Kostenübernahme bei Hospitalisation",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "742-15",
-   "path": "742-15",
+   "path": "7/742-15",
    "id": "CNG A 2013, 2065",
    "eli": null,
    "title": "Vollzugsverordnung über den Datenaustausch für die Prämienverbilligung",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "742-16-zulassungsverordnung-zulv",
-   "path": "742-16-zulassungsverordnung-zulv",
+   "path": "7/742-16-zulassungsverordnung-zulv",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "742-111",
-   "path": "742-111",
+   "path": "7/742-111",
    "id": "CNG A 2020, 2517",
    "eli": null,
    "title": "Verordnung zur Prämienverbilligung für das Jahr 2026",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "742-112-pflegefinanzierungsverordnung-pfv",
-   "path": "742-112-pflegefinanzierungsverordnung-pfv",
+   "path": "7/742-112-pflegefinanzierungsverordnung-pfv",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Pflegefinanzierung",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "742-116-verlustscheinverordnung-vschv",
-   "path": "742-116-verlustscheinverordnung-vschv",
+   "path": "7/742-116-verlustscheinverordnung-vschv",
    "id": "CNG A 2012, 1924",
    "eli": null,
    "title": "Vollzugsverordnung über die Verlustscheine in der obligatorischen Krankenpflegeversicherung",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "744-1-arbeitslosenversicherungsverordnung-ev-avig",
-   "path": "744-1-arbeitslosenversicherungsverordnung-ev-avig",
+   "path": "7/744-1-arbeitslosenversicherungsverordnung-ev-avig",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "751-21-kantonale-wohnbauverordnung-kwev",
-   "path": "751-21-kantonale-wohnbauverordnung-kwev",
+   "path": "7/751-21-kantonale-wohnbauverordnung-kwev",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Wohnbau- und Eigentumsförderung",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "761-11-sozialhilfeverordnung-shv",
-   "path": "761-11-sozialhilfeverordnung-shv",
+   "path": "7/761-11-sozialhilfeverordnung-shv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Sozialhilfe",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "761-21-betreuungsverordnung-betrv",
-   "path": "761-21-betreuungsverordnung-betrv",
+   "path": "7/761-21-betreuungsverordnung-betrv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "762-11-kantonale-familienzulagenverordnung-kfamzv",
-   "path": "762-11-kantonale-familienzulagenverordnung-kfamzv",
+   "path": "7/762-11-kantonale-familienzulagenverordnung-kfamzv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Familienzulagengesetz",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "764-11-kantonale-kinderbetreuungsverordnung-kkibv",
-   "path": "764-11-kantonale-kinderbetreuungsverordnung-kkibv",
+   "path": "7/764-11-kantonale-kinderbetreuungsverordnung-kkibv",
    "id": "CNG A 2012, 1919",
    "eli": null,
    "title": "Vollzugsverordnung zum Kinderbetreuungsgesetz",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "821-11-kantonale-landwirtschaftsverordnung-klwv",
-   "path": "821-11-kantonale-landwirtschaftsverordnung-klwv",
+   "path": "8/821-11-kantonale-landwirtschaftsverordnung-klwv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Kantonalen Landwirtschaftsgesetz",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "821-12-weinverordnung",
-   "path": "821-12-weinverordnung",
+   "path": "8/821-12-weinverordnung",
    "id": "CNG A 2009, 1030",
    "eli": null,
    "title": "Vollzugsverordnung über die kontrollierte Ursprungsbezeichnung für Weine",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "825-11-bauerliche-grundbesitzverordnung-bgbv",
-   "path": "825-11-bauerliche-grundbesitzverordnung-bgbv",
+   "path": "8/825-11-bauerliche-grundbesitzverordnung-bgbv",
    "id": "CNG A 2017, 2135",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den bäuerlichen Grundbesitz",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "826-31-hundeverordnung-huv",
-   "path": "826-31-hundeverordnung-huv",
+   "path": "8/826-31-hundeverordnung-huv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über das Halten von Hunden",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "831-11-kantonale-waldverordnung-kwav",
-   "path": "831-11-kantonale-waldverordnung-kwav",
+   "path": "8/831-11-kantonale-waldverordnung-kwav",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Waldgesetz",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "841-11-kantonale-jagdverordnung-kjsv",
-   "path": "841-11-kantonale-jagdverordnung-kjsv",
+   "path": "8/841-11-kantonale-jagdverordnung-kjsv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum kantonalen Jagdgesetz",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "841-12-jagdprufungsverordnung-jpv",
-   "path": "841-12-jagdprufungsverordnung-jpv",
+   "path": "8/841-12-jagdprufungsverordnung-jpv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung über den Jagdlehrgang und die Jagdprüfung",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "841-13-wildschadenverordnung",
-   "path": "841-13-wildschadenverordnung",
+   "path": "8/841-13-wildschadenverordnung",
    "id": "CNG A 2008, 1175",
    "eli": null,
    "title": "Vollzugsverordnung über die Beiträge an Abwehrmassnahmen sowie die Schatzung und Vergütung von Wildschäden",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "841-14-kantonale-steinwildverordnung-kstwv",
-   "path": "841-14-kantonale-steinwildverordnung-kstwv",
+   "path": "8/841-14-kantonale-steinwildverordnung-kstwv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Regulierung von Steinwildbeständen",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "841-15",
-   "path": "841-15",
+   "path": "8/841-15",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Wildruhegebiete",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "841-16-wsgv",
-   "path": "841-16-wsgv",
+   "path": "8/841-16-wsgv",
    "id": "CNG A 2013, 207",
    "eli": null,
    "title": "Verordnung über die zeitlich befristeten Wildschutzgebiete",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "842-11-fischereiverordnung-kfv",
-   "path": "842-11-fischereiverordnung-kfv",
+   "path": "8/842-11-fischereiverordnung-kfv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Fischerei",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "852-11-bergregalverordnung-brv",
-   "path": "852-11-bergregalverordnung-brv",
+   "path": "8/852-11-bergregalverordnung-brv",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über die Gewinnung mineralischer Rohstoffe",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "854-11-gastgewerbeverordnung-ggv",
-   "path": "854-11-gastgewerbeverordnung-ggv",
+   "path": "8/854-11-gastgewerbeverordnung-ggv",
    "id": "CNG A 2020, 22",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über das Gastgwerbe und den Handel mit alkoholischen Getränken",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "855-11-kantonale-risikoaktivitatenverordnung-kriskv",
-   "path": "855-11-kantonale-risikoaktivitatenverordnung-kriskv",
+   "path": "8/855-11-kantonale-risikoaktivitatenverordnung-kriskv",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "862-1-kantonale-messwesenverordnung-kmwv",
-   "path": "862-1-kantonale-messwesenverordnung-kmwv",
+   "path": "8/862-1-kantonale-messwesenverordnung-kmwv",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über das Messwesen",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "866-31-konsumkreditverordnung",
-   "path": "866-31-konsumkreditverordnung",
+   "path": "8/866-31-konsumkreditverordnung",
    "id": "CNG A 2003, 1752",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über den Konsumkredit",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "866-112-partizipations-reglement",
-   "path": "866-112-partizipations-reglement",
+   "path": "8/866-112-partizipations-reglement",
    "id": "CNG A 2012, 1955",
    "eli": null,
    "title": "Reglement über die Ausgabe von Partizipationsscheinen der Nidwaldner Kantonalbank",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "867-11-sachversicherungsverordnung-nsvv",
-   "path": "867-11-sachversicherungsverordnung-nsvv",
+   "path": "8/867-11-sachversicherungsverordnung-nsvv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Nidwaldner Sachversicherung",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "867-111-pramienreglement",
-   "path": "867-111-pramienreglement",
+   "path": "8/867-111-pramienreglement",
    "id": "CNG A 2018, 2138",
    "eli": null,
    "title": "Reglement über die Prämien und Abgaben sowie den Selbstbehalt in der obligatorischen Versicherung",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "867-112",
-   "path": "867-112",
+   "path": "8/867-112",
    "id": "CNG A 2018, 2142",
    "eli": null,
    "title": "Reglement über die freiwillige Versicherung",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "867-113-schatzungs-und-schadenreglement",
-   "path": "867-113-schatzungs-und-schadenreglement",
+   "path": "8/867-113-schatzungs-und-schadenreglement",
    "id": "CNG A 2018, 2146",
    "eli": null,
    "title": "Reglement über die Schätzung und Schadenregelung",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "867-114-elementarschadenpraventionsreglement",
-   "path": "867-114-elementarschadenpraventionsreglement",
+   "path": "8/867-114-elementarschadenpraventionsreglement",
    "id": "CNG A 2018, 2169",
    "eli": null,
    "title": "Reglement über die Beitragsleistungen an die Elementarschadenprävention",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "911-11-polizeiverordnung-polv",
-   "path": "911-11-polizeiverordnung-polv",
+   "path": "9/911-11-polizeiverordnung-polv",
    "id": "CNG A 2014, 1790",
    "eli": null,
    "title": "Verordnung zum Gesetz über das Polizeiwesen",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "922-1",
-   "path": "922-1",
+   "path": "9/922-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Baden in öffentlichen Gewässern",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "923-11",
-   "path": "923-11",
+   "path": "9/923-11",
    "id": "CNG A 2009, 2195",
    "eli": null,
    "title": "Einführungsverordnung zur Gesetzgebung über Massnahmen zur Wahrung der inneren Sicherheit",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "931-1-kantonale-waffenverordnung-kwv",
-   "path": "931-1-kantonale-waffenverordnung-kwv",
+   "path": "9/931-1-kantonale-waffenverordnung-kwv",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "931-21-kantonale-sprengstoffverordnung-ksprstv",
-   "path": "931-21-kantonale-sprengstoffverordnung-ksprstv",
+   "path": "9/931-21-kantonale-sprengstoffverordnung-ksprstv",
    "id": "CNG 2026-009",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über Sprengstoffe",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "932-11-kantonale-geldspielverordnung-kgspv",
-   "path": "932-11-kantonale-geldspielverordnung-kgspv",
+   "path": "9/932-11-kantonale-geldspielverordnung-kgspv",
    "id": "CNG A 2020, 1842",
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "111-1",
-   "path": "111-1",
+   "path": "1/111-1",
    "id": "CNG A 1966, 265",
    "eli": null,
    "title": "Landratsbeschluss zur Erläuterung der Kantonsverfassung",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "112-1",
-   "path": "112-1",
+   "path": "1/112-1",
    "id": "CNG A 1980, 264",
    "eli": null,
    "title": "Landratsbeschluss über die Festlegung der Kantonsgrenze auf dem Vierwaldstättersee zwischen Nidwalden und den Kantonen Uri, Schwyz und Obwalden",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "112-2",
-   "path": "112-2",
+   "path": "1/112-2",
    "id": "CNG A 1967, 1262; 1968, 156",
    "eli": null,
    "title": "Gerichtlicher Vergleich zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "113-1",
-   "path": "113-1",
+   "path": "1/113-1",
    "id": "CNG A 1989, 1475",
    "eli": null,
    "title": "Landratsbeschluss über die Festlegung des Kantonswappens",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "114-1-rahmenvereinbarung-irv",
-   "path": "114-1-rahmenvereinbarung-irv",
+   "path": "1/114-1-rahmenvereinbarung-irv",
    "id": "CNG A 2006, 398, 399",
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "121-12",
-   "path": "121-12",
+   "path": "1/121-12",
    "id": "CNG Staatsarchiv Nidwalden, Landsgemeindeprotokolle B 189",
    "eli": null,
    "title": "Landsgemeindebeschluss über das Bürgerrecht der Alten Landleute von Unterwalden",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "132-12",
-   "path": "132-12",
+   "path": "1/132-12",
    "id": "CNG A 2021, 392",
    "eli": null,
    "title": "Regierungsratsbeschluss über die Festlegung der Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates für die Amtsdauer 2026-2030",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "133-211",
-   "path": "133-211",
+   "path": "1/133-211",
    "id": "CNG A 2020, 2513",
    "eli": null,
    "title": "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2026",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "141-111",
-   "path": "141-111",
+   "path": "1/141-111",
    "id": "CNG A 1990, 1546",
    "eli": null,
    "title": "Regierungsratsbeschluss über die Feststellung der negativen Rechtskraft der Nidwaldner Gesetzessammlung",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "152-2",
-   "path": "152-2",
+   "path": "1/152-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über das Informatikleistungszentrum der Kantone Obwalden und Nidwalden",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "152-3",
-   "path": "152-3",
+   "path": "1/152-3",
    "id": "CNG 2023-007",
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit im Bereich der Informatik",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "161-12",
-   "path": "161-12",
+   "path": "1/161-12",
    "id": "CNG A 2012, 1652",
    "eli": null,
    "title": "Landratsbeschluss über Amtseid und Handgelübde",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "161-13",
-   "path": "161-13",
+   "path": "1/161-13",
    "id": null,
    "eli": null,
    "title": "Landratsbeschluss über das Ruhegehalt von ehemaligen Mitgliedern des Regierungsrates",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "165-12",
-   "path": "165-12",
+   "path": "1/165-12",
    "id": "CNG A 2012, 1792",
    "eli": null,
    "title": "Landratsbeschluss über die Festlegung der Anstellungsinstanz im Sinne der Personalgesetzgebung",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "165-211",
-   "path": "165-211",
+   "path": "1/165-211",
    "id": "CNG A 2006, 1788",
    "eli": null,
    "title": "Landratsbeschluss über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "191-1",
-   "path": "191-1",
+   "path": "1/191-1",
    "id": null,
    "eli": null,
    "title": "Verfassung der Römisch-Katholischen Landeskirche des Kantons Nidwalden",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "191-2",
-   "path": "191-2",
+   "path": "1/191-2",
    "id": "CNG A 2002, 1496, 1497",
    "eli": null,
    "title": "Verfassung der Evangelisch-Reformierten Kirche Nidwalden",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "191-121",
-   "path": "191-121",
+   "path": "1/191-121",
    "id": "CNG A 1965, 1309",
    "eli": null,
    "title": "Landratsbeschluss über den Kantonsbeitrag an das Kapuzinerkloster Stans",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "211-13",
-   "path": "211-13",
+   "path": "2/211-13",
    "id": "CNG A 1982, 1721",
    "eli": null,
    "title": "Regierungsratsbeschluss über die Bezeichnung des zuständigen Geldinstituts für den Abschluss von Viehverpfändungen",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "214-22-gis-gebuhrentarif",
-   "path": "214-22-gis-gebuhrentarif",
+   "path": "2/214-22-gis-gebuhrentarif",
    "id": "CNG A 2013, 445",
    "eli": null,
    "title": "Gebührentarif für die Nutzung des Geoinformationssystems",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "223-1-nav-hauswirtschaft",
-   "path": "223-1-nav-hauswirtschaft",
+   "path": "2/223-1-nav-hauswirtschaft",
    "id": "CNG A 1985, 810",
    "eli": null,
    "title": "Kantonaler Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "223-2-nav-landwirtschaft",
-   "path": "223-2-nav-landwirtschaft",
+   "path": "2/223-2-nav-landwirtschaft",
    "id": "CNG A 1997, 627",
    "eli": null,
    "title": "Regierungsratsbeschluss über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Landwirtschaft",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "232-12",
-   "path": "232-12",
+   "path": "2/232-12",
    "id": "CNG A 2016, 782",
    "eli": null,
    "title": "Vereinbarung der Kantone Schwyz, Obwalden und Nidwalden über die Zusammenarbeit im Datenschutz",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "261-12",
-   "path": "261-12",
+   "path": "2/261-12",
    "id": "CNG A 2010, 1092",
    "eli": null,
    "title": "Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "261-13",
-   "path": "261-13",
+   "path": "2/261-13",
    "id": null,
    "eli": null,
    "title": "Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien am Ober- und Verwaltungsgericht",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "263-2",
-   "path": "263-2",
+   "path": "2/263-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "263-31",
-   "path": "263-31",
+   "path": "2/263-31",
    "id": "CNG, Beschluss vom 1981-04-21",
    "eli": null,
    "title": "Konvention betreffend die Ausbildung des Strafvollzugspersonals",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "273-1",
-   "path": "273-1",
+   "path": "2/273-1",
    "id": "CNG A 2007, 280, 281, 595, 1971",
    "eli": null,
    "title": "Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "273-42",
-   "path": "273-42",
+   "path": "2/273-42",
    "id": "CNG A 1986, 1652, 1653",
    "eli": null,
    "title": "Vereinbarung über die Mitbenutzung des Untersuchungs- und Strafgefängnisses des Kantons Nidwalden durch den Kanton Uri",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "311-2",
-   "path": "311-2",
+   "path": "3/311-2",
    "id": "CNG A 1971, 767",
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "311-5",
-   "path": "311-5",
+   "path": "3/311-5",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "311-21-bkz-statut",
-   "path": "311-21-bkz-statut",
+   "path": "3/311-21-bkz-statut",
    "id": null,
    "eli": null,
    "title": "Statut der Bildungsdirektoren-Konferenz Zentralschweiz",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "311-51",
-   "path": "311-51",
+   "path": "3/311-51",
    "id": "CNG, Beschluss vom 1900-01-01",
    "eli": null,
    "title": "Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "311-112-entlohnungsvereinbarung",
-   "path": "311-112-entlohnungsvereinbarung",
+   "path": "3/311-112-entlohnungsvereinbarung",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "311-311-rsz",
-   "path": "311-311-rsz",
+   "path": "3/311-311-rsz",
    "id": null,
    "eli": null,
    "title": "Regionales Schulabkommen Zentralschweiz",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "311-312",
-   "path": "311-312",
+   "path": "3/311-312",
    "id": "CNG A 2004, 1603, 1604, 2035",
    "eli": null,
    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "311-561-3",
-   "path": "311-561-3",
+   "path": "3/311-561-3",
    "id": null,
    "eli": null,
    "title": "Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "312-31",
-   "path": "312-31",
+   "path": "3/312-31",
    "id": "CNG A 2003, 1295",
    "eli": null,
    "title": "Landratsbeschluss über die Festlegung der Standorte der Orientierungsschulen im Engelbergertal",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "312-32",
-   "path": "312-32",
+   "path": "3/312-32",
    "id": "CNG A 2005, 1016",
    "eli": null,
    "title": "Landratsbeschluss über die Festlegung des Standortes der Orientierungsschulen von Stans und Ennetmoos",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "313-22",
-   "path": "313-22",
+   "path": "3/313-22",
    "id": "CNG A 1977, 1137",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "313-23",
-   "path": "313-23",
+   "path": "3/313-23",
    "id": "CNG A 1991, 674",
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM)",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "313-24-berufsfachschulvereinbarung-bfsv",
-   "path": "313-24-berufsfachschulvereinbarung-bfsv",
+   "path": "3/313-24-berufsfachschulvereinbarung-bfsv",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "313-53-hfsv",
-   "path": "313-53-hfsv",
+   "path": "3/313-53-hfsv",
    "id": "CNG A 2012, 1796, 1797",
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "313-71",
-   "path": "313-71",
+   "path": "3/313-71",
    "id": null,
    "eli": null,
    "title": "Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "315-1-hochschulkonkordat",
-   "path": "315-1-hochschulkonkordat",
+   "path": "3/315-1-hochschulkonkordat",
    "id": "CNG A 2014, 2133, 2134; A 2015, 307",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "315-2-interkantonale-universitatsvereinbarung-iuv",
-   "path": "315-2-interkantonale-universitatsvereinbarung-iuv",
+   "path": "3/315-2-interkantonale-universitatsvereinbarung-iuv",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "317-11",
-   "path": "317-11",
+   "path": "3/317-11",
    "id": "CNG A 2012, 541, 996",
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Vereinbarung",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "317-21-fhv",
-   "path": "317-21-fhv",
+   "path": "3/317-21-fhv",
    "id": "CNG A 2005, 182, 183, 547",
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung ab 2005",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "317-111-zfhvo",
-   "path": "317-111-zfhvo",
+   "path": "3/317-111-zfhvo",
    "id": null,
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Verordnung",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "317-112",
-   "path": "317-112",
+   "path": "3/317-112",
    "id": null,
    "eli": null,
    "title": "Personalverordnung der Hochschule Luzern, FH Zentralschweiz",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "317-113-gebuhrenverordnung-hslu",
-   "path": "317-113-gebuhrenverordnung-hslu",
+   "path": "3/317-113-gebuhrenverordnung-hslu",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "321-2",
-   "path": "321-2",
+   "path": "3/321-2",
    "id": null,
    "eli": null,
    "title": "Statut der Innerschweizerischen Kulturstiftung",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "321-3",
-   "path": "321-3",
+   "path": "3/321-3",
    "id": "CNG, Beschluss vom 1988-04-08",
    "eli": null,
    "title": "Statuten der Stiftung «Weg der Schweiz», statuts de la fondation «Voie Suisse», statuti della fondazione «Via Svizzera», statüts de la fundaziun «Via Svizra»",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "521-2",
-   "path": "521-2",
+   "path": "5/521-2",
    "id": "CNG A 2012, 1319, 1915",
    "eli": null,
    "title": "Landratsbeschluss über die Festsetzung des Kantonssteuerfusses",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "522-1",
-   "path": "522-1",
+   "path": "5/522-1",
    "id": "CNG A 1960, 475",
    "eli": null,
    "title": "Gesetz betreffend Beitritt zum Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "522-11",
-   "path": "522-11",
+   "path": "5/522-11",
    "id": "CNG A 1960, 475",
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "611-2-ivhb",
-   "path": "611-2-ivhb",
+   "path": "6/611-2-ivhb",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "611-111",
-   "path": "611-111",
+   "path": "6/611-111",
    "id": "CNG A 2018, 1620",
    "eli": null,
    "title": "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "611-112",
-   "path": "611-112",
+   "path": "6/611-112",
    "id": "CNG 2024-027",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Fristverlängerung zur Inkraftsetzung der Zonenpläne sowie Bau- und Zonenreglemente der Gemeinden",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "611-113",
-   "path": "611-113",
+   "path": "6/611-113",
    "id": "CNG 2025-007",
    "eli": null,
    "title": "Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "612-1-ivobg",
-   "path": "612-1-ivobg",
+   "path": "6/612-1-ivobg",
    "id": null,
    "eli": null,
    "title": "Gesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "612-2-ivob",
-   "path": "612-2-ivob",
+   "path": "6/612-2-ivob",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "613-111",
-   "path": "613-111",
+   "path": "6/613-111",
    "id": "CNG A 2018, 2133",
    "eli": null,
    "title": "Gebührentarif Brandschutz",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "622-131",
-   "path": "622-131",
+   "path": "6/622-131",
    "id": "CNG A 2008, 2311",
    "eli": null,
    "title": "Landratsbeschluss betreffend die Genehmigung des kantonalen Radwegkonzepts 2008",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "631-2-ivrv",
-   "path": "631-2-ivrv",
+   "path": "6/631-2-ivrv",
    "id": "CNG A 2007, 1567",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "632-1",
-   "path": "632-1",
+   "path": "6/632-1",
    "id": "CNG A 1959, 470",
    "eli": null,
    "title": "Staatsvertrag zwischen den Kantonen Obwalden und Nidwalden betreffend die Nutzung der Engelbergeraa",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "642-32",
-   "path": "642-32",
+   "path": "6/642-32",
    "id": "CNG A 1981, 444, 730",
    "eli": null,
    "title": "Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an den Centralschweizerischen Kraftwerken",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "642-33-energielieferungsvertrag-kkl",
-   "path": "642-33-energielieferungsvertrag-kkl",
+   "path": "6/642-33-energielieferungsvertrag-kkl",
    "id": "CNG A 1984, 756, 757, 1013",
    "eli": null,
    "title": "Vertrag zwischen den Centralschweizerischen Kraftwerken, Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Leibstadt zu Beteiligungsbedingungen",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "642-34-energielieferungsvertrag-kkg",
-   "path": "642-34-energielieferungsvertrag-kkg",
+   "path": "6/642-34-energielieferungsvertrag-kkg",
    "id": "CNG A 1984, 756, 763, 1013",
    "eli": null,
    "title": "Vertrag zwischen den Centralschweizerischen Kraftwerken Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Gösgen-Däniken zu Beteiligungsbedingungen",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "642-35",
-   "path": "642-35",
+   "path": "6/642-35",
    "id": "CNG A 2011, 1781; A 2012, 558",
    "eli": null,
    "title": "Landratsbeschluss über Beteiligungen und Investitionen des Kantonalen Elektrizitätswerkes Nidwalden zur Produktion von erneuerbarem Strom",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "642-41",
-   "path": "642-41",
+   "path": "6/642-41",
    "id": "CNG A 1998, 469, 1048",
    "eli": null,
    "title": "Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an der DIAX Holding",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "642-42",
-   "path": "642-42",
+   "path": "6/642-42",
    "id": "CNG A 1998, 1136, 1629",
    "eli": null,
    "title": "Landratsbeschluss über die Tätigkeit des Kantonalen Elektrizitätswerkes Nidwalden auf dem Gebiet der Versorgung mit Audio- und Videosignalen",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "642-43",
-   "path": "642-43",
+   "path": "6/642-43",
    "id": "CNG A 2020, 2118",
    "eli": null,
    "title": "Landratsbeschluss über die Einführung neuer Energieträger beim Kantonalen Elektrizitätswerk Nidwalden",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "651-2-vereinbarung-vsz",
-   "path": "651-2-vereinbarung-vsz",
+   "path": "6/651-2-vereinbarung-vsz",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "651-21-gebuhrentarif-vsz",
-   "path": "651-21-gebuhrentarif-vsz",
+   "path": "6/651-21-gebuhrentarif-vsz",
    "id": null,
    "eli": null,
    "title": "Gebührentarif des Verkehrssicherheitszentrums Obwalden / Nidwalden",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "651-121",
-   "path": "651-121",
+   "path": "6/651-121",
    "id": "CNG A 2009, 441",
    "eli": null,
    "title": "Verwaltungsvereinbarung über den polizeilichen Betrieb des Seelisbergtunnels",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "652-11",
-   "path": "652-11",
+   "path": "6/652-11",
    "id": "CNG A 2015, 1505, 1674, 2102",
    "eli": null,
    "title": "Landratsbeschluss über die kantonalen Schwellenwerte im öffentlichen Verkehr",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "654-2",
-   "path": "654-2",
+   "path": "6/654-2",
    "id": "CNG A 1997, 1752, 1753",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Schiffahrt auf dem Vierwaldstättersee",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "711-111",
-   "path": "711-111",
+   "path": "7/711-111",
    "id": "CNG A 2019, 2133",
    "eli": null,
    "title": "Ausführungsbestimmungen betreffend die Anwendung verschreibungspflichtiger Arzneimittel",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "714-2-weiterbildungsfinanzierungsvereinbarung-wfv",
-   "path": "714-2-weiterbildungsfinanzierungsvereinbarung-wfv",
+   "path": "7/714-2-weiterbildungsfinanzierungsvereinbarung-wfv",
    "id": "CNG 2022-038",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "714-111",
-   "path": "714-111",
+   "path": "7/714-111",
    "id": "CNG A 2020, 2116",
    "eli": null,
    "title": "Landratsbeschluss über das Dotationskapital der Spital Nidwalden Immobilien-Gesellschaft und des Kantonsspitals Nidwalden",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "714-153-spitalabkommen-engelberg",
-   "path": "714-153-spitalabkommen-engelberg",
+   "path": "7/714-153-spitalabkommen-engelberg",
    "id": null,
    "eli": null,
    "title": "Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "717-3",
-   "path": "717-3",
+   "path": "7/717-3",
    "id": null,
    "eli": null,
    "title": "Konkordat betreffend das Laboratorium der Urkantone",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "717-32",
-   "path": "717-32",
+   "path": "7/717-32",
    "id": "CNG A 2010, 239",
    "eli": null,
    "title": "Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "717-311",
-   "path": "717-311",
+   "path": "7/717-311",
    "id": "CNG A 2014, 2376",
    "eli": null,
    "title": "Gebühren für hoheitliche Tätigkeiten des Laboratoriums der Urkantone",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "717-312",
-   "path": "717-312",
+   "path": "7/717-312",
    "id": "CNG A 2010, 1980",
    "eli": null,
    "title": "Entschädigungen für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "717-313",
-   "path": "717-313",
+   "path": "7/717-313",
    "id": "CNG A 2010, 1987",
    "eli": null,
    "title": "Gebühren für hoheitliche Tätigkeiten des Kantonschemikers der Urkantone",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "721-22",
-   "path": "721-22",
+   "path": "7/721-22",
    "id": "CNG A 2003, 1454, 1455; A 2004, 56",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "722-2",
-   "path": "722-2",
+   "path": "7/722-2",
    "id": "CNG A 1986, 1488, 1489",
    "eli": null,
    "title": "Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "732-5",
-   "path": "732-5",
+   "path": "7/732-5",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes und des Bundesgesetzes gegen die Schwarzarbeit",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "741-41",
-   "path": "741-41",
+   "path": "7/741-41",
    "id": "CNG A 2004, 2018, 2019; A 2005, 547",
    "eli": null,
    "title": "Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "741-411",
-   "path": "741-411",
+   "path": "7/741-411",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen über die berufliche Vorsorge",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "741-412",
-   "path": "741-412",
+   "path": "7/741-412",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "742-13",
-   "path": "742-13",
+   "path": "7/742-13",
    "id": "CNG A 2013, 516",
    "eli": null,
    "title": "Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Abgeltung der Akut- und Übergangspflege",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "742-14",
-   "path": "742-14",
+   "path": "7/742-14",
    "id": "CNG A 2011, 581",
    "eli": null,
    "title": "Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Finanzierung der stationären Leistungen",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "742-113-ivhsm",
-   "path": "742-113-ivhsm",
+   "path": "7/742-113-ivhsm",
    "id": "CNG A 2008, 1879, 1880; A 2009, 2",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die hochspezialisierte Medizin",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "742-114-1-spitalliste-zu-den-ausbildungsleistungen",
-   "path": "742-114-1-spitalliste-zu-den-ausbildungsleistungen",
+   "path": "7/742-114-1-spitalliste-zu-den-ausbildungsleistungen",
    "id": "CNG 2024-026",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Ausbildungsleistungen der Spitäler im Jahr 2026",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "742-115-pflegeheimliste",
-   "path": "742-115-pflegeheimliste",
+   "path": "7/742-115-pflegeheimliste",
    "id": "CNG A 2016, 1072",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "742-117",
-   "path": "742-117",
+   "path": "7/742-117",
    "id": "CNG A 2020, 1935",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2026 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "742-118",
-   "path": "742-118",
+   "path": "7/742-118",
    "id": "CNG A 2021, 256",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Festlegung der Höhe der Pflegetaxen 2026 für Pflegeleistungen in Alters- und Pflegeheimen",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "742-141",
-   "path": "742-141",
+   "path": "7/742-141",
    "id": "CNG A 2011, 1599",
    "eli": null,
    "title": "Vertrag zwischen dem Kanton Nidwalden und der Einwohnergemeinde Seelisberg betreffend Abgeltung von Pflegeleistungen",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "742-144",
-   "path": "742-144",
+   "path": "7/742-144",
    "id": "CNG A 2021, 400",
    "eli": null,
    "title": "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2026 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "744-2",
-   "path": "744-2",
+   "path": "7/744-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über ein gemeinsames regionales Arbeitsvermittlungszentrum der Kantone Obwalden und Nidwalden",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "744-3",
-   "path": "744-3",
+   "path": "7/744-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über eine gemeinsame öffentliche Arbeitslosenkasse der Kantone Obwalden und Nidwalden",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "761-3-ivse",
-   "path": "761-3-ivse",
+   "path": "7/761-3-ivse",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "761-22-liste-der-anerkannten-betreuungsangebote",
-   "path": "761-22-liste-der-anerkannten-betreuungsangebote",
+   "path": "7/761-22-liste-der-anerkannten-betreuungsangebote",
    "id": "CNG A 2021, 494",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Liste der Einrichtungen für die Betreuung von volljährigen Betreuungsbedürftigen",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "821-111",
-   "path": "821-111",
+   "path": "8/821-111",
    "id": "CNG A 2002, 445",
    "eli": null,
    "title": "Regierungsratsbeschluss zur Bekämpfung des Erregers des Birnengitterrostes",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "821-112",
-   "path": "821-112",
+   "path": "8/821-112",
    "id": "CNG A 2006, 98",
    "eli": null,
    "title": "Regierungsratsbeschluss zur Entfernung hochanfälliger Feuerbrand-Wirtspflanzen im Kanton Nidwalden",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "821-113",
-   "path": "821-113",
+   "path": "8/821-113",
    "id": "CNG A 2009, 761",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend einem Anpflanz- und Inverkehrbringungsverbot für Weissdornpflanzen im Kanton Nidwalden",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "826-126",
-   "path": "826-126",
+   "path": "8/826-126",
    "id": "CNG A 1989, 1018",
    "eli": null,
    "title": "Verfügung über die Bekämpfung der Varroamilbenkrankheit der Bienen",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "826-128",
-   "path": "826-128",
+   "path": "8/826-128",
    "id": "CNG A 2002, 219",
    "eli": null,
    "title": "Verfügung über die Flächensanierung von seuchenhaften Lungenkrankheiten bei Schweinen",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "841-111",
-   "path": "841-111",
+   "path": "8/841-111",
    "id": "CNG A 2021, 1190",
    "eli": null,
    "title": "Jagdbetriebsvorschriften 2026",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "841-121",
-   "path": "841-121",
+   "path": "8/841-121",
    "id": "CNG A 1966, 1209",
    "eli": null,
    "title": "Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "841-122",
-   "path": "841-122",
+   "path": "8/841-122",
    "id": "CNG A 1968, 486",
    "eli": null,
    "title": "Gegenrechtserklärung der Kantonsregierungen von Aargau und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "841-123",
-   "path": "841-123",
+   "path": "8/841-123",
    "id": "CNG A 1978, 1674",
    "eli": null,
    "title": "Gegenrechtserklärung der Jagdverwaltung des Kantons Bern und der Kantonsregierung von Nidwalden über die Anerkennung der Jagdfähigkeitsausweise",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "842-2",
-   "path": "842-2",
+   "path": "8/842-2",
    "id": "CNG A 1979, 20, 21",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "842-21",
-   "path": "842-21",
+   "path": "8/842-21",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "853-11",
-   "path": "853-11",
+   "path": "8/853-11",
    "id": "CNG A 1974, 1265",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "861-1-ivth",
-   "path": "861-1-ivth",
+   "path": "8/861-1-ivth",
    "id": "CNG A 2002, 405",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "866-111",
-   "path": "866-111",
+   "path": "8/866-111",
    "id": "CNG A 2011, 1375",
    "eli": null,
    "title": "Landratsbeschluss über die Umwandlung und Festsetzung des Dotationskapitals der Nidwaldner Kantonalbank",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "912-1-polizeikonkordat-zentralschweiz",
-   "path": "912-1-polizeikonkordat-zentralschweiz",
+   "path": "9/912-1-polizeikonkordat-zentralschweiz",
    "id": "CNG A 2010, 1107",
    "eli": null,
    "title": "Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "912-2",
-   "path": "912-2",
+   "path": "9/912-2",
    "id": null,
    "eli": null,
    "title": "Übereinkunft betreffend die Polizeitransporte",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "912-3-ikapol",
-   "path": "912-3-ikapol",
+   "path": "9/912-3-ikapol",
    "id": "CNG A 2007,1859",
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "912-4",
-   "path": "912-4",
+   "path": "9/912-4",
    "id": "CNG A 2004, 528, 529, 1111",
    "eli": null,
    "title": "Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "912-5-viclas-konkordat",
-   "path": "912-5-viclas-konkordat",
+   "path": "9/912-5-viclas-konkordat",
    "id": "CNG 2009, 1527",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "912-6-vpti",
-   "path": "912-6-vpti",
+   "path": "9/912-6-vpti",
    "id": "CNG A 2020, 2346, 2348; A 2021, 489",
    "eli": null,
    "title": "Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "912-7-vhis",
-   "path": "912-7-vhis",
+   "path": "9/912-7-vhis",
    "id": "CNG 2026-016",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "912-61",
-   "path": "912-61",
+   "path": "9/912-61",
    "id": "CNG A 2020, 2346; A 2021, 489",
    "eli": null,
    "title": "Landratsbeschluss über den Beitritt zur Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz (VPTI)",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "912-71-vhis",
-   "path": "912-71-vhis",
+   "path": "9/912-71-vhis",
    "id": "CNG 2024-051",
    "eli": null,
    "title": "Landratsbeschluss über den Beitritt zur Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "923-1",
-   "path": "923-1",
+   "path": "9/923-1",
    "id": null,
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "932-2-gsk",
-   "path": "932-2-gsk",
+   "path": "9/932-2-gsk",
    "id": "CNG A 2020, 386, 388, 1846",
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "932-3-ikv-2020",
-   "path": "932-3-ikv-2020",
+   "path": "9/932-3-ikv-2020",
    "id": "CNG A 2020, 386, 413, 1846",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
