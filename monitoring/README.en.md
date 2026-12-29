@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nidwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:25 UTC, Nidwalden: systematic collection (gesetze.nw.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:06 UTC, Nidwalden: systematic collection (gesetze.nw.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-nidwalden-20261229t150655z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-nidwalden-20261229t140708z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-nidwalden-20261229t130707z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-nidwalden-20261229t120808z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-nidwalden-20261229t110709z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-nidwalden-20261229t100704z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-nidwalden-20261229t080836z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-nidwalden-20261229t052042z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-nidwalden-20261226t212457z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-nidwalden-20261223t080938z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-nidwalden-20261223t052014z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:09](checks/2026-12.md#ch-lexwork-nidwalden-20261202t060901z) | lexwork-nidwalden | 146 | 0 | 0 | 0 | 3 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:33](checks/2026-12.md#ch-lexwork-nidwalden-20261201t063328z) | lexwork-nidwalden | 183 | 0 | 0 | 0 | 3 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:30](checks/2026-11.md#ch-lexwork-nidwalden-20261130t063031z) | lexwork-nidwalden | 128 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
-| [2026-11-29 06:18](checks/2026-11.md#ch-lexwork-nidwalden-20261129t061845z) | lexwork-nidwalden | 154 | 0 | 0 | 0 | 5 (0) | no change `verify-differ` | — |
-| [2026-11-28 06:25](checks/2026-11.md#ch-lexwork-nidwalden-20261128t062556z) | lexwork-nidwalden | 126 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
-| [2026-11-27 06:33](checks/2026-11.md#ch-lexwork-nidwalden-20261127t063344z) | lexwork-nidwalden | 169 | 0 | 0 | 0 | 3 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
