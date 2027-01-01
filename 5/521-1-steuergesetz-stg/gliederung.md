@@ -16,7 +16,7 @@
 #### 2.3.2 Bewertung
 #### 2.3.3 Schuldenabzug
 #### 2.3.4 Steuerberechnung
-#### 2.3.5 Minimalsteuer auf Grundstücken
+#### 2.3.5 …
 ### 2.4 Kopfsteuer
 ### 2.5 Zeitliche Bemessung
 ## 3 Gewinn- und Kapitalsteuern
@@ -35,7 +35,7 @@
 #### 3.3.1 Steuerobjekt
 #### 3.3.2 Berechnung des Eigenkapitals
 #### 3.3.3 Steuerberechnung
-#### 3.3.4 Minimalsteuer auf Grundstücken
+#### 3.3.4 …
 ### 3.4 Zeitliche Bemessung
 ### 3.5 Steueranteile
 ## 4 Kirchensteuern

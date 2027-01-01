@@ -1,0 +1,8 @@
+# Art. 176a Elektronische Verfahren
+1 Das Verfahren vor der Steuerbehörde kann elektronisch durchgeführt werden. Dabei sind die Authentizität und Integrität der übermittelten Daten sicherzustellen.
+2 Der Kanton stellt für Verfahren nach diesem Gesetz eine Plattform für die elektronische Übermittlung von Dokumenten (Steuerplattform) zur Verfügung.
+3 Bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, kann eine elektronische Bestätigung der Angaben durch die steuerpflichtige Person anstelle der Unterzeichnung treten. Die Eingabe gilt in dem Zeitpunkt als eingereicht, in dem die steuerpflichtige Person die Übermittlungsquittung erhält.
+4 Die Steuerbehörde kann verlangen, dass Dokumente auf Papier nachgereicht werden, wenn aufgrund technischer Probleme die Gefahr besteht, dass die Bearbeitung innert nützlicher Frist nicht möglich ist oder dies zur Überprüfung der Echtheit der Dokumente oder zur weiteren Verwendung nötig ist.
+5 Personen, die mit der Steuerbehörde über die Steuerplattform kommunizieren, kann die Akteneinsicht auf dieser Plattform gewährt werden.
+6 Die Steuerbehörde kann der steuerpflichtigen Person mit deren Einverständnis Verfügungen und Entscheide elektronisch eröffnen sowie Dokumente elektronisch übermitteln. Die Zustellung gilt im Zeitpunkt des erstmaligen Abrufs als erfolgt; dies wird auf der Abrufquittung ausgewiesen. Die Zustellung gilt spätestens am Ende des siebten Tages nach der Übermittlung an die Adresse der steuerpflichtigen Person auf der Steuerplattform als erfolgt; dies wird auf der Nichtabholquittung ausgewiesen.
+7 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.

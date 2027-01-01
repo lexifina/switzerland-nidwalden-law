@@ -1,0 +1,2 @@
+# Art. 43a 2. erweiterter Teuerungsausgleich
+1 Soweit die Höhe von Abzügen bei deren Einführung beziehungsweise Änderung mit der Höhe entsprechender Abzüge bei der direkten Bundessteuer übereinstimmt und die Abzüge höchstens drei Jahre später als bei der direkten Bundessteuer eingeführt beziehungsweise geändert wurden, kann der Regierungsrat im Rahmen des ordentlichen Teuerungsausgleichs die Höhe der Abzüge derjenigen bei der direkten Bundessteuer angleichen, falls auch bei der direkten Bundessteuer ein Teuerungsausgleich erfolgt.
