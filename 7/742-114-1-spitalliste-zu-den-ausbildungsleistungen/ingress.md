@@ -1,6 +1,6 @@
-# Regierungsratsbeschluss betreffend die Ausbildungsleistungen der Spitäler im Jahr 2026
+# Regierungsratsbeschluss betreffend die Ausbildungsleistungen der Spitäler im Jahr 2027
 (Spitalliste zu den Ausbildungsleistungen)
-vom 16.09.2025
+vom 22.09.2026
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG), Art. 5 Ziff. 3 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG) und Art. 4 Abs. 2 des Einführungsgesetzes vom 24. April 2024 zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (Pflegeausbildungsförderungsgesetz, PAFG),
 beschliesst:
