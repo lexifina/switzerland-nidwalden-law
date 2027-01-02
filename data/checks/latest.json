@@ -1,35 +1,42 @@
 {
- "generated": "2027-01-02T15:10:46Z",
+ "generated": "2027-01-02T16:37:00Z",
  "latest": {
   "lexwork-nidwalden|switzerland/nidwalden/acts": {
-   "attempt": 8,
+   "attempt": 1,
    "audit": null,
-   "census": {},
-   "check_id": "ch-lexwork-nidwalden-20270102T150710Z",
+   "census": {
+    "checked": 398,
+    "current": 398,
+    "gone": 0,
+    "held": 398,
+    "pending": 0,
+    "source_in_scope": 401
+   },
+   "check_id": "ch-lexwork-nidwalden-20270102T163637Z",
    "commits": null,
    "corpus": "switzerland/nidwalden/acts",
-   "error": "RuntimeError: switzerland-nidwalden-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2027-01-02T15:07:12Z",
+   "error": null,
+   "finished": "2027-01-02T16:37:00Z",
    "flags": [],
    "gap": 0,
-   "note": null,
-   "outcome": "failed",
+   "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 0,
-   "runner": "lawwatch switzerland (08a05acd17)",
+   "requests": 3,
+   "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "401 acts in force (gesetze.nw.ch)",
    "source": "lexwork-nidwalden",
-   "started": "2027-01-02T15:07:10Z",
+   "started": "2027-01-02T16:36:37Z",
    "unexplained": 0,
    "verify": null
   }
