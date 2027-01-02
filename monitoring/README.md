@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nidwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:06 UTC, Nidwalden: Systematische Sammlung (gesetze.nw.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:07 UTC, Nidwalden: Systematische Sammlung (gesetze.nw.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-nidwalden-20270102t150710z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-nidwalden-20270102t140716z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-nidwalden-20270102t130655z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-nidwalden-20270102t120846z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-nidwalden-20270102t110630z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-nidwalden-20270102t100633z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-nidwalden-20270102t080752z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-nidwalden-20270102t050032z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-nidwalden-20270101t140825z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-nidwalden-20270101t130732z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-nidwalden-20270101t120716z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-nidwalden-20270101t110715z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-nidwalden-20270101t100715z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-nidwalden-20270101t090722z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-nidwalden-20270101t080718z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-nidwalden-20270101t051939z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-nidwalden-20261231t110933z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-nidwalden-20261231t051705z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-nidwalden-20261229t150655z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-nidwalden-20261229t140708z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-nidwalden-20261229t130707z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 06:08](checks/2026-12.md#ch-lexwork-nidwalden-20261206t060827z) | lexwork-nidwalden | 84 | 0 | 0 | 0 | 5 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-05 05:58](checks/2026-12.md#ch-lexwork-nidwalden-20261205t055837z) | lexwork-nidwalden | 85 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-04 06:01](checks/2026-12.md#ch-lexwork-nidwalden-20261204t060134z) | lexwork-nidwalden | 79 | 0 | 0 | 0 | 3 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-03 06:00](checks/2026-12.md#ch-lexwork-nidwalden-20261203t060013z) | lexwork-nidwalden | 85 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-02 06:09](checks/2026-12.md#ch-lexwork-nidwalden-20261202t060901z) | lexwork-nidwalden | 146 | 0 | 0 | 0 | 3 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-01 06:33](checks/2026-12.md#ch-lexwork-nidwalden-20261201t063328z) | lexwork-nidwalden | 183 | 0 | 0 | 0 | 3 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-30 06:30](checks/2026-11.md#ch-lexwork-nidwalden-20261130t063031z) | lexwork-nidwalden | 128 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 
