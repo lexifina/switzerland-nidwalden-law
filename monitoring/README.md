@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nidwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2027-01-02 16:37 UTC, Nidwalden: Systematische Sammlung (gesetze.nw.ch): 3 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 16:57 UTC, Nidwalden: Systematische Sammlung (gesetze.nw.ch): 35 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Nidwalden: Systematische Sammlung (gesetze.nw.ch)](https://gesetze.nw.ch/) | `<act>/` | täglich | 2027-01-02 16:37 UTC | keine Änderung | beobachtet |
+| [Nidwalden: Systematische Sammlung (gesetze.nw.ch)](https://gesetze.nw.ch/) | `<act>/` | täglich | 2027-01-02 16:57 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:56](checks/2027-01.md#ch-lexwork-nidwalden-20270102t165630z) | lexwork-nidwalden | 35 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2027-01-02 16:36](checks/2027-01.md#ch-lexwork-nidwalden-20270102t163637z) | lexwork-nidwalden | 3 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-nidwalden-20270102t150710z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-nidwalden-20270102t140716z) | lexwork-nidwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |

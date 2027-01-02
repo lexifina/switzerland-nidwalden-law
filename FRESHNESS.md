@@ -8,7 +8,7 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Nidwalden: Systematische Sammlung (gesetze.nw.ch) · `switzerland/nidwalden/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2027-01-02 16:37 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2027-01-02 16:57 UTC**.
 - Vorschriften hier: 398; aktuell gegenüber der Quelle: 398; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
 - Nicht veröffentlicht: 0 (—); ohne Grund: 0.
 

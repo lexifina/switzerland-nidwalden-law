@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:37:00Z",
+ "generated": "2027-01-02T16:57:00Z",
  "latest": {
   "lexwork-nidwalden|switzerland/nidwalden/acts": {
    "attempt": 1,
@@ -12,11 +12,11 @@
     "pending": 0,
     "source_in_scope": 401
    },
-   "check_id": "ch-lexwork-nidwalden-20270102T163637Z",
+   "check_id": "ch-lexwork-nidwalden-20270102T165630Z",
    "commits": null,
    "corpus": "switzerland/nidwalden/acts",
    "error": null,
-   "finished": "2027-01-02T16:37:00Z",
+   "finished": "2027-01-02T16:57:00Z",
    "flags": [],
    "gap": 0,
    "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
@@ -26,7 +26,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 3,
+   "requests": 35,
    "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
@@ -36,7 +36,7 @@
    },
    "snapshot": "401 acts in force (gesetze.nw.ch)",
    "source": "lexwork-nidwalden",
-   "started": "2027-01-02T16:36:37Z",
+   "started": "2027-01-02T16:56:30Z",
    "unexplained": 0,
    "verify": null
   }
