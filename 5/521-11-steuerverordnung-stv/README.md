@@ -1,11 +1,11 @@
 # Verordnung zum Gesetz über die Steuern des Kantons und der Gemeinden
 
-Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-01) · <https://gesetze.nw.ch/app/de/texts_of_law/521.11>
+Steuerverordnung, StV · 7 versions, from 2021-01-01 (latest in force: 2027-01-01) · <https://gesetze.nw.ch/app/de/texts_of_law/521.11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | § 1 | [art-001.md](art-001.md) | 0 |  |
-| § 2 | [art-002.md](art-002.md) | 0 |  |
+| § 2 | [art-002.md](art-002.md) | 1 | 2027-01-01 |
 | § 3 | [art-003.md](art-003.md) | 0 |  |
 | § 4 | [art-004.md](art-004.md) | 0 |  |
 | § 5 | [art-005.md](art-005.md) | 0 |  |
@@ -60,7 +60,7 @@ Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-0
 | § 47 | [art-047.md](art-047.md) | 0 |  |
 | § 48 | [art-048.md](art-048.md) | 0 |  |
 | § 49 | [art-049.md](art-049.md) | 0 |  |
-| § 50 | [art-050.md](art-050.md) | 0 |  |
+| § 50 | [art-050.md](art-050.md) | 1 | 2027-01-01 |
 | § 51 | [art-051.md](art-051.md) | 0 |  |
 | § 52 | [art-052.md](art-052.md) | 0 |  |
 | § 53 | [art-053.md](art-053.md) | 0 |  |
@@ -79,9 +79,9 @@ Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-0
 | § 65 | [art-065.md](art-065.md) | 0 |  |
 | § 65a | [art-065a.md](art-065a.md) | 0 |  |
 | § 67a | [art-067a.md](art-067a.md) | 0 |  |
-| § 68 | [art-068.md](art-068.md) | 0 |  |
+| § 68 | [art-068.md](art-068.md) | 1 | 2027-01-01 |
 | § 69 | [art-069.md](art-069.md) | 0 |  |
-| § 70 | [art-070.md](art-070.md) | 0 |  |
+| § 70 | [art-070.md](art-070.md) | 1 | 2027-01-01 |
 | § 71 | [art-071.md](art-071.md) | 0 |  |
 | § 73 | [art-073.md](art-073.md) | 0 |  |
 | § 74 | [art-074.md](art-074.md) | 0 |  |
@@ -107,8 +107,6 @@ Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-0
 | § 81d | [art-081d.md](art-081d.md) | 1 | 2025-01-01 |
 | § 81e | [art-081e.md](art-081e.md) | 1 | 2025-01-01 |
 | § 82 | [art-082.md](art-082.md) | 0 |  |
-| § 83 | [art-083.md](art-083.md) | 0 |  |
-| § 84 | [art-084.md](art-084.md) | 0 |  |
 | § 84a | [art-084a.md](art-084a.md) | 0 |  |
 | § 85 | [art-085.md](art-085.md) | 0 |  |
 | § 86 | [art-086.md](art-086.md) | 0 |  |
@@ -123,6 +121,7 @@ Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-0
 | § 90 | [art-090.md](art-090.md) | 0 |  |
 | § 91 | [art-091.md](art-091.md) | 0 |  |
 | § 92 | [art-092.md](art-092.md) | 0 |  |
+| § 92a | [art-092a.md](art-092a.md) | 1 | 2027-01-01 |
 | § 93 | [art-093.md](art-093.md) | 0 |  |
 | § 93a | [art-093a.md](art-093a.md) | 0 |  |
 | § 93b | [art-093b.md](art-093b.md) | 0 |  |
@@ -130,6 +129,7 @@ Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-0
 | § 61–62 | [art-6162.md](art-6162.md) | 0 |  |
 | § 66–67 | [art-6667.md](art-6667.md) | 0 |  |
 | § 72–72a | [art-7272a.md](art-7272a.md) | 0 |  |
+| § 83–84 | [art-8384.md](art-8384.md) | 1 | 2027-01-01 |
 | § A1-1 | [art-a001-001.md](art-a001-001.md) | 0 |  |
 | § A1-2 | [art-a001-002.md](art-a001-002.md) | 0 |  |
 | § A1-3 | [art-a001-003.md](art-a001-003.md) | 0 |  |
@@ -142,17 +142,17 @@ Steuerverordnung, StV · 6 versions, from 2021-01-01 (latest in force: 2026-01-0
 | § A1-10 | [art-a001-010.md](art-a001-010.md) | 0 |  |
 | § A1-11 | [art-a001-011.md](art-a001-011.md) | 0 |  |
 | § A1-12 | [art-a001-012.md](art-a001-012.md) | 0 |  |
-| § A1-13 | [art-a001-013.md](art-a001-013.md) | 0 |  |
-| § A1-14 | [art-a001-014.md](art-a001-014.md) | 0 |  |
+| § A1-13 | [art-a001-013.md](art-a001-013.md) | 1 | 2027-01-01 |
+| § A1-14 | [art-a001-014.md](art-a001-014.md) | 1 | 2027-01-01 |
 | § A1-15 | [art-a001-015.md](art-a001-015.md) | 0 |  |
 | § A1-16 | [art-a001-016.md](art-a001-016.md) | 0 |  |
 | § A1-17 | [art-a001-017.md](art-a001-017.md) | 1 | 2025-01-01 |
-| § A1-18 | [art-a001-018.md](art-a001-018.md) | 5 | 2026-01-01 |
-| § A1-19 | [art-a001-019.md](art-a001-019.md) | 1 | 2025-01-01 |
-| § A1-20 | [art-a001-020.md](art-a001-020.md) | 2 | 2026-01-01 |
-| § A1-21 | [art-a001-021.md](art-a001-021.md) | 3 | 2026-01-01 |
+| § A1-18 | [art-a001-018.md](art-a001-018.md) | 6 | 2027-01-01 |
+| § A1-19 | [art-a001-019.md](art-a001-019.md) | 2 | 2027-01-01 |
+| § A1-20 | [art-a001-020.md](art-a001-020.md) | 3 | 2027-01-01 |
+| § A1-21 | [art-a001-021.md](art-a001-021.md) | 4 | 2027-01-01 |
 | § A1-22 | [art-a001-022.md](art-a001-022.md) | 0 |  |
-| § A1-23 | [art-a001-023.md](art-a001-023.md) | 2 | 2026-01-01 |
+| § A1-23 | [art-a001-023.md](art-a001-023.md) | 3 | 2027-01-01 |
 | § A1-24 | [art-a001-024.md](art-a001-024.md) | 0 |  |
 | § A1-25 | [art-a001-025.md](art-a001-025.md) | 1 | 2025-01-01 |
 | § A1-26 | [art-a001-026.md](art-a001-026.md) | 1 | 2025-01-01 |

@@ -1,10 +1,10 @@
 # Gesetz über die Steuern des Kantons und der Gemeinden
 
-Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) · <https://gesetze.nw.ch/app/de/texts_of_law/521.1>
+Steuergesetz, StG · 5 versions, from 2021-01-01 (latest in force: 2027-01-01) · <https://gesetze.nw.ch/app/de/texts_of_law/521.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Art. 1 | [art-001.md](art-001.md) | 0 |  |
+| Art. 1 | [art-001.md](art-001.md) | 1 | 2027-01-01 |
 | Art. 2 | [art-002.md](art-002.md) | 0 |  |
 | Art. 3 | [art-003.md](art-003.md) | 0 |  |
 | Art. 3a | [art-003a.md](art-003a.md) | 0 |  |
@@ -33,31 +33,32 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 21a | [art-021a.md](art-021a.md) | 0 |  |
 | Art. 21b | [art-021b.md](art-021b.md) | 0 |  |
 | Art. 22 | [art-022.md](art-022.md) | 0 |  |
-| Art. 23 | [art-023.md](art-023.md) | 0 |  |
+| Art. 23 | [art-023.md](art-023.md) | 1 | 2027-01-01 |
 | Art. 23a | [art-023a.md](art-023a.md) | 0 |  |
-| Art. 24 | [art-024.md](art-024.md) | 1 | 2025-01-01 |
-| Art. 25 | [art-025.md](art-025.md) | 0 |  |
+| Art. 24 | [art-024.md](art-024.md) | 2 | 2027-01-01 |
+| Art. 25 | [art-025.md](art-025.md) | 1 | 2027-01-01 |
 | Art. 26 | [art-026.md](art-026.md) | 0 |  |
-| Art. 27 | [art-027.md](art-027.md) | 0 |  |
+| Art. 27 | [art-027.md](art-027.md) | 1 | 2027-01-01 |
 | Art. 28 | [art-028.md](art-028.md) | 0 |  |
 | Art. 29 | [art-029.md](art-029.md) | 0 |  |
-| Art. 30 | [art-030.md](art-030.md) | 0 |  |
+| Art. 30 | [art-030.md](art-030.md) | 1 | 2027-01-01 |
 | Art. 31 | [art-031.md](art-031.md) | 0 |  |
 | Art. 31a | [art-031a.md](art-031a.md) | 0 |  |
 | Art. 32 | [art-032.md](art-032.md) | 0 |  |
 | Art. 33 | [art-033.md](art-033.md) | 0 |  |
 | Art. 34 | [art-034.md](art-034.md) | 0 |  |
-| Art. 35 | [art-035.md](art-035.md) | 2 | 2026-01-01 |
+| Art. 35 | [art-035.md](art-035.md) | 3 | 2027-01-01 |
 | Art. 36 | [art-036.md](art-036.md) | 1 | 2025-01-01 |
 | Art. 37 | [art-037.md](art-037.md) | 0 |  |
 | Art. 38 | [art-038.md](art-038.md) | 0 |  |
-| Art. 39 | [art-039.md](art-039.md) | 3 | 2026-01-01 |
-| Art. 40 | [art-040.md](art-040.md) | 2 | 2026-01-01 |
+| Art. 39 | [art-039.md](art-039.md) | 4 | 2027-01-01 |
+| Art. 40 | [art-040.md](art-040.md) | 3 | 2027-01-01 |
 | Art. 41 | [art-041.md](art-041.md) | 0 |  |
 | Art. 42 | [art-042.md](art-042.md) | 0 |  |
 | Art. 42a | [art-042a.md](art-042a.md) | 0 |  |
 | Art. 42b | [art-042b.md](art-042b.md) | 0 |  |
-| Art. 43 | [art-043.md](art-043.md) | 0 |  |
+| Art. 43 | [art-043.md](art-043.md) | 1 | 2027-01-01 |
+| Art. 43a | [art-043a.md](art-043a.md) | 1 | 2027-01-01 |
 | Art. 44 | [art-044.md](art-044.md) | 0 |  |
 | Art. 45 | [art-045.md](art-045.md) | 0 |  |
 | Art. 46 | [art-046.md](art-046.md) | 0 |  |
@@ -67,10 +68,8 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 50 | [art-050.md](art-050.md) | 1 | 2025-01-01 |
 | Art. 51 | [art-051.md](art-051.md) | 0 |  |
 | Art. 52 | [art-052.md](art-052.md) | 0 |  |
-| Art. 53 | [art-053.md](art-053.md) | 0 |  |
+| Art. 53 | [art-053.md](art-053.md) | 1 | 2027-01-01 |
 | Art. 54 | [art-054.md](art-054.md) | 0 |  |
-| Art. 55 | [art-055.md](art-055.md) | 0 |  |
-| Art. 56 | [art-056.md](art-056.md) | 0 |  |
 | Art. 57 | [art-057.md](art-057.md) | 0 |  |
 | Art. 58 | [art-058.md](art-058.md) | 0 |  |
 | Art. 59 | [art-059.md](art-059.md) | 0 |  |
@@ -79,7 +78,7 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 62 | [art-062.md](art-062.md) | 0 |  |
 | Art. 63 | [art-063.md](art-063.md) | 0 |  |
 | Art. 64 | [art-064.md](art-064.md) | 0 |  |
-| Art. 65 | [art-065.md](art-065.md) | 0 |  |
+| Art. 65 | [art-065.md](art-065.md) | 1 | 2027-01-01 |
 | Art. 66 | [art-066.md](art-066.md) | 0 |  |
 | Art. 67 | [art-067.md](art-067.md) | 0 |  |
 | Art. 68 | [art-068.md](art-068.md) | 0 |  |
@@ -95,7 +94,7 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 77a | [art-077a.md](art-077a.md) | 0 |  |
 | Art. 77b | [art-077b.md](art-077b.md) | 0 |  |
 | Art. 77c | [art-077c.md](art-077c.md) | 0 |  |
-| Art. 78 | [art-078.md](art-078.md) | 0 |  |
+| Art. 78 | [art-078.md](art-078.md) | 1 | 2027-01-01 |
 | Art. 78a | [art-078a.md](art-078a.md) | 0 |  |
 | Art. 78b | [art-078b.md](art-078b.md) | 0 |  |
 | Art. 79 | [art-079.md](art-079.md) | 0 |  |
@@ -107,7 +106,7 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 84 | [art-084.md](art-084.md) | 0 |  |
 | Art. 85 | [art-085.md](art-085.md) | 0 |  |
 | Art. 86 | [art-086.md](art-086.md) | 0 |  |
-| Art. 87 | [art-087.md](art-087.md) | 0 |  |
+| Art. 87 | [art-087.md](art-087.md) | 1 | 2027-01-01 |
 | Art. 90 | [art-090.md](art-090.md) | 0 |  |
 | Art. 91 | [art-091.md](art-091.md) | 0 |  |
 | Art. 92 | [art-092.md](art-092.md) | 0 |  |
@@ -116,16 +115,16 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 97 | [art-097.md](art-097.md) | 0 |  |
 | Art. 98 | [art-098.md](art-098.md) | 0 |  |
 | Art. 101 | [art-101.md](art-101.md) | 0 |  |
-| Art. 102 | [art-102.md](art-102.md) | 0 |  |
-| Art. 103 | [art-103.md](art-103.md) | 0 |  |
+| Art. 102–103 | [art-102103.md](art-102103.md) | 1 | 2027-01-01 |
 | Art. 104 | [art-104.md](art-104.md) | 0 |  |
 | Art. 105 | [art-105.md](art-105.md) | 0 |  |
 | Art. 106 | [art-106.md](art-106.md) | 0 |  |
 | Art. 107 | [art-107.md](art-107.md) | 0 |  |
-| Art. 107a | [art-107a.md](art-107a.md) | 0 |  |
+| Art. 107a | [art-107a.md](art-107a.md) | 1 | 2027-01-01 |
+| Art. 107b | [art-107b.md](art-107b.md) | 1 | 2027-01-01 |
 | Art. 108 | [art-108.md](art-108.md) | 0 |  |
 | Art. 109 | [art-109.md](art-109.md) | 0 |  |
-| Art. 110 | [art-110.md](art-110.md) | 0 |  |
+| Art. 110 | [art-110.md](art-110.md) | 1 | 2027-01-01 |
 | Art. 111 | [art-111.md](art-111.md) | 0 |  |
 | Art. 112 | [art-112.md](art-112.md) | 0 |  |
 | Art. 113 | [art-113.md](art-113.md) | 0 |  |
@@ -175,8 +174,8 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 153 | [art-153.md](art-153.md) | 0 |  |
 | Art. 154 | [art-154.md](art-154.md) | 0 |  |
 | Art. 155 | [art-155.md](art-155.md) | 0 |  |
-| Art. 156 | [art-156.md](art-156.md) | 0 |  |
-| Art. 157 | [art-157.md](art-157.md) | 0 |  |
+| Art. 156 | [art-156.md](art-156.md) | 1 | 2027-01-01 |
+| Art. 157 | [art-157.md](art-157.md) | 1 | 2027-01-01 |
 | Art. 157a | [art-157a.md](art-157a.md) | 0 |  |
 | Art. 157b | [art-157b.md](art-157b.md) | 0 |  |
 | Art. 158 | [art-158.md](art-158.md) | 0 |  |
@@ -185,7 +184,7 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 161 | [art-161.md](art-161.md) | 0 |  |
 | Art. 162 | [art-162.md](art-162.md) | 0 |  |
 | Art. 163 | [art-163.md](art-163.md) | 0 |  |
-| Art. 164 | [art-164.md](art-164.md) | 0 |  |
+| Art. 164 | [art-164.md](art-164.md) | 1 | 2027-01-01 |
 | Art. 165–166 | [art-165166.md](art-165166.md) | 0 |  |
 | Art. 167 | [art-167.md](art-167.md) | 0 |  |
 | Art. 168 | [art-168.md](art-168.md) | 0 |  |
@@ -197,9 +196,10 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 174 | [art-174.md](art-174.md) | 0 |  |
 | Art. 175 | [art-175.md](art-175.md) | 0 |  |
 | Art. 176 | [art-176.md](art-176.md) | 0 |  |
+| Art. 176a | [art-176a.md](art-176a.md) | 1 | 2027-01-01 |
 | Art. 177 | [art-177.md](art-177.md) | 0 |  |
 | Art. 178 | [art-178.md](art-178.md) | 0 |  |
-| Art. 179 | [art-179.md](art-179.md) | 0 |  |
+| Art. 179 | [art-179.md](art-179.md) | 1 | 2027-01-01 |
 | Art. 179a | [art-179a.md](art-179a.md) | 0 |  |
 | Art. 180 | [art-180.md](art-180.md) | 0 |  |
 | Art. 181 | [art-181.md](art-181.md) | 0 |  |
@@ -218,7 +218,7 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 194 | [art-194.md](art-194.md) | 0 |  |
 | Art. 195 | [art-195.md](art-195.md) | 0 |  |
 | Art. 195a | [art-195a.md](art-195a.md) | 0 |  |
-| Art. 196 | [art-196.md](art-196.md) | 0 |  |
+| Art. 196 | [art-196.md](art-196.md) | 1 | 2027-01-01 |
 | Art. 197 | [art-197.md](art-197.md) | 0 |  |
 | Art. 198 | [art-198.md](art-198.md) | 0 |  |
 | Art. 199 | [art-199.md](art-199.md) | 0 |  |
@@ -298,7 +298,7 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 261–266 | [art-261266.md](art-261266.md) | 0 |  |
 | Art. 267 | [art-267.md](art-267.md) | 0 |  |
 | Art. 268 | [art-268.md](art-268.md) | 0 |  |
-| Art. 269 | [art-269.md](art-269.md) | 0 |  |
+| Art. 269 | [art-269.md](art-269.md) | 1 | 2027-01-01 |
 | Art. 270 | [art-270.md](art-270.md) | 0 |  |
 | Art. 271 | [art-271.md](art-271.md) | 0 |  |
 | Art. 272 | [art-272.md](art-272.md) | 0 |  |
@@ -317,8 +317,9 @@ Steuergesetz, StG · 4 versions, from 2021-01-01 (latest in force: 2026-01-01) �
 | Art. 282 | [art-282.md](art-282.md) | 0 |  |
 | Art. 283 | [art-283.md](art-283.md) | 0 |  |
 | Art. 284 | [art-284.md](art-284.md) | 0 |  |
+| Art. 55–56 | [art-5556.md](art-5556.md) | 1 | 2027-01-01 |
 | Art. 88–89 | [art-8889.md](art-8889.md) | 0 |  |
 | Art. 94–95 | [art-9495.md](art-9495.md) | 0 |  |
 | Art. 99–100 | [art-99100.md](art-99100.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 0 |  |
+| Gliederung | [gliederung.md](gliederung.md) | 1 | 2027-01-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 1 | 2027-01-01 |

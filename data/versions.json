@@ -334,25 +334,25 @@
      "text_as_of": null,
      "units": 54,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/161.3/versions/638",
-     "sha256": "17c85d80adce958dbf06d5b419757edda556d35873c6d322e9d01b3f3e26f000"
+     "sha256": "93453c2de96b03ae22a6778ee79ee69f200885d60f87bf2bc94d7b175d52d5ac"
     },
     {
      "from": "2023-10-01",
      "to": "2026-12-31",
-     "status": "as captured",
+     "status": "replaced",
      "text_as_of": null,
      "units": 54,
-     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/161.3",
-     "sha256": "675ed93baf7a6a779a3a50e1316ae7645fb56a19238d2c3ebc10cc33b8ddd0a2"
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/161.3/versions/1185",
+     "sha256": "d10144250b0c27dc1cf0522a1db8025f7220a6a27986fbc3f45e447e3a149d85"
     },
     {
      "from": "2027-01-01",
      "to": null,
-     "status": "not yet in force",
+     "status": "as captured",
      "text_as_of": null,
-     "units": 54,
-     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/161.3/versions/1538",
-     "sha256": "471842cd2503fe7a92db576703c06b08774fdd1f268ed2ca84ab2b17dd5f51e6"
+     "units": 55,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/161.3",
+     "sha256": "468cdd82d7a671892f64e1b8784b714f5731ea612a9a33620de66db82b0bd2e0"
     }
    ]
   },
@@ -886,20 +886,20 @@
     {
      "from": "2016-01-01",
      "to": "2026-12-31",
-     "status": "as captured",
+     "status": "replaced",
      "text_as_of": null,
      "units": 59,
-     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/261.2",
-     "sha256": "a320e840facf2655711fc17d9fd91a3b3be8809b0d55a30c706b2718f1bdaafe"
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/261.2/versions/1288",
+     "sha256": "681a001298e018ec8bc4fc648e7084744f0fac289db28284d3c9928f170fca78"
     },
     {
      "from": "2027-01-01",
      "to": null,
-     "status": "not yet in force",
+     "status": "as captured",
      "text_as_of": null,
-     "units": 58,
-     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/261.2/versions/1539",
-     "sha256": "f1ae116710f891a2f99aadb52f2f10d5e068822123523a3bf3c406d2db00d481"
+     "units": 59,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/261.2",
+     "sha256": "211af84e7436f73ba26c8bcbb32d40f451203d5522bee99875ea8c0041e42511"
     }
    ]
   },
@@ -1563,7 +1563,7 @@
      "text_as_of": null,
      "units": 317,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.1/versions/974",
-     "sha256": "cacad59626c5e68b1f4ef4b964feaee0ef5086d6635154449fb81d7ccd021492"
+     "sha256": "d4f960af55c4cf8a061945bab94acecb49d0bd5f20d84abf7ca4b566dc69ef81"
     },
     {
      "from": "2023-01-01",
@@ -1572,7 +1572,7 @@
      "text_as_of": null,
      "units": 317,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.1/versions/1107",
-     "sha256": "8378fbadbb053af1a583e77922064556734e80d04791d6acaddbf7bd4f2f374e"
+     "sha256": "d1548a6a15d77b2b292f1cf31698d4bcdb06b53d45f61033de1d7cde86ed0e57"
     },
     {
      "from": "2025-01-01",
@@ -1581,16 +1581,25 @@
      "text_as_of": null,
      "units": 318,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.1/versions/1337",
-     "sha256": "5c0171e2d4b8cb0faee9075d52f182f7fb8484442d9b14fa440c8bddf9fbdd08"
+     "sha256": "ffc6666e43cb165fe6a5f994c3dcb2ff5cbd2006a19571469741f57153d8fb61"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 318,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.1/versions/1468",
+     "sha256": "30ca9fdefa2b582cf611a14c0cf58902baaef52ccf599795bef39f647c06b5c4"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 318,
+     "units": 319,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.1",
-     "sha256": "cf8159bdbb0f4f9868feabaadc908a47fe47d9f733dc66d0b84444c839e9eb0d"
+     "sha256": "57574a0b6f02a6b17dcc83ddc004bff61da6ad9b49ea756ea4138c762e9ad906"
     }
    ]
   },
@@ -1752,20 +1761,20 @@
     {
      "from": "2017-08-01",
      "to": "2026-12-31",
-     "status": "in force",
+     "status": "replaced",
      "text_as_of": null,
      "units": 17,
-     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/611.3",
-     "sha256": "95d714ea7f7e907202877c0062e22a32224132071bb4edf268f5ba3b786df611"
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/611.3/versions/522",
+     "sha256": "c343698dd4ffec3dfffdf75440b0f9aa8e9637a7b2e5a11b3dab8b0ecb347e85"
     },
     {
      "from": "2027-01-01",
      "to": null,
-     "status": "not yet in force",
+     "status": "in force",
      "text_as_of": null,
      "units": 17,
-     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/611.3/versions/1537",
-     "sha256": "96d847f3eea680ef712fea3f118ef095a3368f2298624d7b4299c42fc913074b"
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/611.3",
+     "sha256": "dc71cacfcb149e1e409fc2aee8673673dbfe44b4771132734307aef27202f419"
     }
    ]
   },
@@ -4466,7 +4475,7 @@
      "text_as_of": null,
      "units": 142,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/888",
-     "sha256": "e330e6b580f49d974fa733759a4695001454277d5fe9eabd21b84e8e65087e9f"
+     "sha256": "c3a09561a25f88524dfe7fcfa82e094446b19ef27a49378394432b55455c08c9"
     },
     {
      "from": "2022-01-01",
@@ -4475,7 +4484,7 @@
      "text_as_of": null,
      "units": 142,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1008",
-     "sha256": "12cf7a7e9301a776fd01d65ac7f1eba5cd2861690897779e692fd2bff56ea124"
+     "sha256": "a24bcab5e1a3f3b1bc53e03b48f4fbdcd1d962deee305f713bdbc35ef4209727"
     },
     {
      "from": "2023-01-01",
@@ -4484,7 +4493,7 @@
      "text_as_of": null,
      "units": 142,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1085",
-     "sha256": "4b6128665b1500af5aae007dc7ab3566c318014e4edf3307a806a220a8834d48"
+     "sha256": "b1c8a48b04b7a1e3c3ef05e2c54a6b4e519aab762378d95ddb782a8fabbe48d0"
     },
     {
      "from": "2024-01-01",
@@ -4493,7 +4502,7 @@
      "text_as_of": null,
      "units": 142,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1292",
-     "sha256": "d053259a531b98aca4e109c36b9225ee8553f337d9b8ab3de54ef1d7aa86874c"
+     "sha256": "958966e0406c6c04b17a06aaa13366698bedde4ce9cc07aa0e20d7b2fc69792d"
     },
     {
      "from": "2025-01-01",
@@ -4502,16 +4511,25 @@
      "text_as_of": null,
      "units": 154,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1329",
-     "sha256": "d1326c463316ab0957cfa79c67939eec3d2c1aa047baa5baecad9b6facc4057b"
+     "sha256": "0fd219f8a777aac96dc0a666368fd5415b45203cfdf4f22379961b908d2f1c2b"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 154,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1431",
+     "sha256": "1cd8cc6e0b501b64541f5df6fe9ae38030f43a40ee1edfa102ff5b963be4ded7"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 154,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/521.11",
-     "sha256": "041d699ceecfeb2c0ba8814249865cfcd4cb560adacb9534866c0401369ddb3a"
+     "sha256": "77d26970b66ae36f74a1583b4d11f18f1b8aae240441e176347956c6edd00505"
     }
    ]
   },
@@ -5563,7 +5581,7 @@
   {
    "slug": "742-111",
    "short": "NG 742.111",
-   "title": "Verordnung zur Prämienverbilligung für das Jahr 2026",
+   "title": "Verordnung zur Prämienverbilligung für das Jahr 2027",
    "url": "https://gesetze.nw.ch/app/de/texts_of_law/742.111",
    "versions": [
     {
@@ -5573,7 +5591,7 @@
      "text_as_of": null,
      "units": 8,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/729",
-     "sha256": "40c4304566419a3463c517a84cf6f4937f2c0047972369cb0318597b6215d0c2"
+     "sha256": "cd2cd9b6ad55511b0fc648895a7b50966bc2c1cc536a30b46beb8b5a9531d6bb"
     },
     {
      "from": "2022-01-01",
@@ -5582,7 +5600,7 @@
      "text_as_of": null,
      "units": 8,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/954",
-     "sha256": "77ecc767c5142408d63b948583d3af9756640ef7c83c06d250c779f67d693773"
+     "sha256": "a6df41bd87f964da5cf580bf53b0daaeda9963b32bed37f55f05315ec2c7b90b"
     },
     {
      "from": "2023-01-01",
@@ -5591,7 +5609,7 @@
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/1069",
-     "sha256": "d2b7284cffa3febb9d091cb39fb0486ead8398c4ec58846f977c82b997487fdb"
+     "sha256": "e5023c3b3758011e674fd6b052def7ea8ef836fc1ad11374f6df855eea277c0e"
     },
     {
      "from": "2024-01-01",
@@ -5600,7 +5618,7 @@
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/1224",
-     "sha256": "1e2f0320ddc3688406c6a347a4a42a4aa9daf03be527e4ef97a25d7fb3119032"
+     "sha256": "c4922fd1033fe92fc56cd1917b75761a0a8b0fedc7a2a8bbae6a6a37588bad71"
     },
     {
      "from": "2025-01-01",
@@ -5609,16 +5627,25 @@
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/1344",
-     "sha256": "ae8ca69b8d44d42ef4d3a142c72dafde1df1f62337c98d684191fe73a6044baf"
+     "sha256": "4278ed496f6416db2fde3db5652b4fe3067d2c41b18b21c97432bcca464a0738"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/1454",
+     "sha256": "a87c0f8aced0b461a6af6ace50b0e0dd4f880f0cabba8dcbf03175b72951e3d3"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.111",
-     "sha256": "472cb59a3f5d624e7e7d01ba0427d9027bc69da5c2350582515b06cfe3eee9e5"
+     "sha256": "1605b254b29729bea13bc94adc906aad15167934d44c85d1b77ec0fa70c9bb51"
     }
    ]
   },
@@ -6598,7 +6625,7 @@
   {
    "slug": "133-211",
    "short": "NG 133.211",
-   "title": "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2026",
+   "title": "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2027",
    "url": "https://gesetze.nw.ch/app/de/texts_of_law/133.211",
    "versions": [
     {
@@ -6608,7 +6635,7 @@
      "text_as_of": null,
      "units": 4,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/633",
-     "sha256": "e05f9dfda658a50944d7f1b7bb3dc4bb8c350c72c77d67a08b00031dd6d4d8eb"
+     "sha256": "f8e32fbae42d090c5aa0e9b807c07f145654c5b03d2de012916abb483ff25fcb"
     },
     {
      "from": "2021-12-15",
@@ -6617,7 +6644,7 @@
      "text_as_of": null,
      "units": 4,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/967",
-     "sha256": "14509442f70c267ea57c1fbf11eb3f57fdc4498733d806fe48e7fa2a9e849619"
+     "sha256": "f2e2c8912a364411ff025520a93a106624a51db85da752f1099ac93d1a033ba1"
     },
     {
      "from": "2022-12-14",
@@ -6626,7 +6653,7 @@
      "text_as_of": null,
      "units": 4,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/1070",
-     "sha256": "34806aa93debfa9fa397d75b6c91ede9d9f215209166b695b71aa3c3fe5bdc8d"
+     "sha256": "1521cb7e11ed128ee997c5e219646a129f4a4de3240736cd39227e20eba00b29"
     },
     {
      "from": "2023-12-13",
@@ -6635,7 +6662,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/1204",
-     "sha256": "ed5856f5150ec99fb35ac31a8a589d9050e75722ae687154bdb1cef2a52aef1c"
+     "sha256": "bb4af2bf4c5744f8361a01aff33c05e89156ad78333fbdcd603a54350a463177"
     },
     {
      "from": "2024-12-10",
@@ -6644,16 +6671,25 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/1330",
-     "sha256": "183a9c9c0287f2a37d0c01bdc614d3d5dc90fb667171b4571ecc06ce5e35b676"
+     "sha256": "ea8d908e12281e0bebc14332474bcc87c0ddf118cd1dc2bbf07d926094b23579"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 3,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/1458",
+     "sha256": "0de710e2214174ab584438b9c9900a05146fe380fa9c790a63f77949bf23a99b"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 3,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/133.211",
-     "sha256": "09fbd0ecc43b0d73bbeb7cb8e35989637eb817dec382340efcf8388b6fa9b4b6"
+     "sha256": "027d5161f2f8416e73805acf2a1d2befa44ecd9b0ce6c9829452e8a3f4808a1c"
     }
    ]
   },
@@ -8516,7 +8552,7 @@
   {
    "slug": "742-114-1-spitalliste-zu-den-ausbildungsleistungen",
    "short": "Spitalliste zu den Ausbildungsleistungen",
-   "title": "Regierungsratsbeschluss betreffend die Ausbildungsleistungen der Spitäler im Jahr 2026",
+   "title": "Regierungsratsbeschluss betreffend die Ausbildungsleistungen der Spitäler im Jahr 2027",
    "url": "https://gesetze.nw.ch/app/de/texts_of_law/742.114.1",
    "versions": [
     {
@@ -8526,16 +8562,25 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.114.1/versions/1303",
-     "sha256": "ad167a7d6d3f5637c4b30248031493b7182a3683de9f80c6def270038685a66d"
+     "sha256": "2b4ff5323ef4e5ed89342acb43ad63b03b8fce90674e5dae4b67859675858c3b"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 3,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.114.1/versions/1419",
+     "sha256": "6b5aea81d01f70aac28785272d2a9428220de21f11d9780b42c4b2d31faad233"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 3,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.114.1",
-     "sha256": "71cbf903174af45b71bfe4ad8d0d93c2d290db26fdec713583ed79db07e2ffbf"
+     "sha256": "3a870778d2926f9f4a01e657721dd4906a8ad5f2668486ffe809b62301af0375"
     }
    ]
   },
@@ -8552,7 +8597,7 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115/versions/924",
-     "sha256": "0c19c15554f12a05f2520d66748200ee510886ece82db75ecfb15742b7c170dd"
+     "sha256": "e46a199ec2a1c533579d401087bc84b3cc5c4f137039f6bd58a3cfd812520247"
     },
     {
      "from": "2021-01-01",
@@ -8561,7 +8606,7 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115/versions/925",
-     "sha256": "e8440989cd2dfae424d09c464b8daf54f1d669ff999d8bf685b7b3503599a064"
+     "sha256": "30bf997f07c42e3211214fb0210998f50aa27d2d14a9b7b203019c828bfec4df"
     },
     {
      "from": "2023-07-01",
@@ -8570,7 +8615,7 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115/versions/1183",
-     "sha256": "a4a3d2964b20af29695867246b28a2d598d4745cd60d35d5ab86bde37507a41b"
+     "sha256": "d21f8a53491072cc004b9a0c2e007f21f471d5c5f9a832055c39a69d5fbc8dbb"
     },
     {
      "from": "2024-07-01",
@@ -8579,7 +8624,7 @@
      "text_as_of": null,
      "units": 8,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115/versions/1325",
-     "sha256": "f449374c47a8a3038d81f8cbfa52427f7cadfd3ae14a8b42a1346b454174890b"
+     "sha256": "58d6d79f2aabcf8831584c3bfb8e20d54c693b2985689514e7e8a7026706fc0e"
     },
     {
      "from": "2025-05-15",
@@ -8588,23 +8633,32 @@
      "text_as_of": null,
      "units": 8,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115/versions/1484",
-     "sha256": "4e19132830e609dbaad2095bd5a47c378502f595981ed27ed8598fe16c9f357e"
+     "sha256": "bb4349f6373858f9388db903c69c3d3364ad8c5b56387adfe8bda334617354d9"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 8,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115/versions/1485",
+     "sha256": "8d63bcf658f5501787efeb6a7e56264358ea7a380e6a66cd034eaecfef86fef4"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 8,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.115",
-     "sha256": "99128d62fd74390540e48b05de6a77c7358a219e7b6e4d71293f97589a0f6bbb"
+     "sha256": "d28af916425b4cd6b9ac3945d60c7d1ce49a270ade4ed220715f22a1ad411744"
     }
    ]
   },
   {
    "slug": "742-117",
    "short": "NG 742.117",
-   "title": "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2026 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen",
+   "title": "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2027 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen",
    "url": "https://gesetze.nw.ch/app/de/texts_of_law/742.117",
    "versions": [
     {
@@ -8614,7 +8668,7 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/598",
-     "sha256": "9f26776494279e31b93089647f59bbafd63c6cfba326c5d45391a9e433353375"
+     "sha256": "c8c7d6897cdf159dd871ef5dda6a007b832e9a9677362108955a101c46cac801"
     },
     {
      "from": "2022-01-01",
@@ -8623,7 +8677,7 @@
      "text_as_of": null,
      "units": 7,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/956",
-     "sha256": "62d3fe5a261c8ecef6cecc288bf945669fa733d937cee01547c07407eee3f274"
+     "sha256": "9ac0737d0f95ccf60aa6079137632b181a4861ba6b01c8a0e79ae4dabb9a58c6"
     },
     {
      "from": "2023-01-01",
@@ -8632,7 +8686,7 @@
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/1057",
-     "sha256": "277f12226eee7cee3dc35b85172f034853a7893f535a9758d851c151d07e24bb"
+     "sha256": "8b3d60a24bd160d3afa75ac81698a4b3a23fc05c381f3e18650865faefff9611"
     },
     {
      "from": "2024-01-01",
@@ -8641,7 +8695,7 @@
      "text_as_of": null,
      "units": 5,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/1196",
-     "sha256": "7eb31cd4eb3f80b262162c0594d17fda7b2b4dfe8ad404dc1a508f13009d15ae"
+     "sha256": "40bf03a391f9aa50fbe16d789ac041def3f3d0b10819d9fd7af06c9ca8a10df9"
     },
     {
      "from": "2025-01-01",
@@ -8650,23 +8704,32 @@
      "text_as_of": null,
      "units": 5,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/1318",
-     "sha256": "0e9b43e3219609ab30ab02378df630c213b14957648ce0b38a3e52c477c31b57"
+     "sha256": "c0e7d3000297c3c8614b61bae075a82f521c8d8f22aab1eb211d5a175f9c90d3"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/1421",
+     "sha256": "d6eb337d4950f9c504a707f0e95ad6e06fca8f5e3d45ae1525532b15b645970e"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 6,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.117",
-     "sha256": "37a5c4068901a9f5b67ccbbb30a388b9c2b7e8c833855dcd3fec59da549c06a0"
+     "sha256": "26c9503e14fdadd94bb54773c1e0ed591477c10c07bf003b543da19e82c6135f"
     }
    ]
   },
   {
    "slug": "742-118",
    "short": "NG 742.118",
-   "title": "Regierungsratsbeschluss betreffend Festlegung der Höhe der Pflegetaxen 2026 für Pflegeleistungen in Alters- und Pflegeheimen",
+   "title": "Regierungsratsbeschluss betreffend Festlegung der Höhe der Pflegetaxen 2027 für Pflegeleistungen in Alters- und Pflegeheimen",
    "url": "https://gesetze.nw.ch/app/de/texts_of_law/742.118",
    "versions": [
     {
@@ -8676,7 +8739,7 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/599",
-     "sha256": "2bb1e8ec07ef1bef9b5d44ebf79d9f15df5aa0e66bdd8885e8c4f81a7c877c96"
+     "sha256": "eda361a50a51a8b7ce45bfa5277b4ac23a004874f560b3168ed283e17a91ad35"
     },
     {
      "from": "2022-01-01",
@@ -8685,7 +8748,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/955",
-     "sha256": "ad33b15df6060959e8d3d86cdeae4653c3213b03182d899d59a88250e3d04a1b"
+     "sha256": "0c2e165c42fe4425873be52d20d2357c2b1c4deb19aee3bfcfbbf6a77621ddf4"
     },
     {
      "from": "2023-01-01",
@@ -8694,7 +8757,7 @@
      "text_as_of": null,
      "units": 10,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1060",
-     "sha256": "c89c89393ba4c29e2f08b44895952b289ad2f7ffdd564bebb81c203c478a108e"
+     "sha256": "0914bfc904115f25a557535a4fb7f22704dbc342a0be609f3e69abbe14f5a58e"
     },
     {
      "from": "2024-01-01",
@@ -8703,7 +8766,7 @@
      "text_as_of": null,
      "units": 9,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1247",
-     "sha256": "3da0615763173e4bcdb696b5f2acdaf72bb6969e7d0f3e255567e64eb5d23058"
+     "sha256": "98f872b58464a49f90fdf469f0e9c6a1b8ae07e7592df56ad53291aaa6a6470e"
     },
     {
      "from": "2025-01-01",
@@ -8712,7 +8775,7 @@
      "text_as_of": null,
      "units": 9,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1321",
-     "sha256": "23c35e8f40e079469bc57f77f8f14dbe55aa932a6c21b145f9d0e035136bcd09"
+     "sha256": "74eee973cc425c45d64440e03eac1f2f38471828d397973bd860231bf0306b9e"
     },
     {
      "from": "2026-01-01",
@@ -8721,16 +8784,25 @@
      "text_as_of": null,
      "units": 9,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1528",
-     "sha256": "3a0374754556efcca29eafe830052c873914c702b6bc9103a93a805aa7ef548a"
+     "sha256": "c6695565194d5214ae036aca126bec3ecc8150fd465b56db4b38251dbccc8ac7"
     },
     {
      "from": "2026-06-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1542",
+     "sha256": "a34c35c39fde7ffaae29b42676c96b788d1f416177d023ae145509f6e8124ce5"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 9,
      "source_url": "https://gesetze.nw.ch/api/de/texts_of_law/742.118",
-     "sha256": "65013fceda40b0d78dc937678bd262254911d5a1b05f6a00d66b8a3fc632defe"
+     "sha256": "2c58bd6da77a225438fe3d631e44bc667e33d4025bf054d451ae020d037f9f86"
     }
    ]
   },

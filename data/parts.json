@@ -437,6 +437,22 @@
     "932-3-ikv-2020"
    ],
    "sha256": "0d20ae89cff028c2c8141d6a00018781121e4026e8670332a3f9bb9f39f55f3c"
+  },
+  "95-watch-2027-01-02.json": {
+   "acts": [
+    "133-211",
+    "161-3-entschadigungsgesetz-entschg",
+    "261-2-prozesskostengesetz-pkog",
+    "521-1-steuergesetz-stg",
+    "521-11-steuerverordnung-stv",
+    "611-3-mehrwertabgabegesetz-mwag",
+    "742-111",
+    "742-114-1-spitalliste-zu-den-ausbildungsleistungen",
+    "742-115-pflegeheimliste",
+    "742-117",
+    "742-118"
+   ],
+   "sha256": "dc614d389eadafc5fa421315eaca8064c39ec14959266217876cb7aece7d5122"
   }
  },
  "schema": 1

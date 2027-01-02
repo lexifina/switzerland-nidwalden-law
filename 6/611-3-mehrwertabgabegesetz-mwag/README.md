@@ -1,6 +1,6 @@
 # Einführungsgesetz zum Raumplanungsgesetz betreffend Mehrwertabgabe
 
-Mehrwertabgabegesetz, MWAG · 2 versions, from 2017-08-01 (latest in force: 2017-08-01) · <https://gesetze.nw.ch/app/de/texts_of_law/611.3>
+Mehrwertabgabegesetz, MWAG · 2 versions, from 2017-08-01 (latest in force: 2027-01-01) · <https://gesetze.nw.ch/app/de/texts_of_law/611.3>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
